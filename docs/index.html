@@ -1,0 +1,984 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Use UniMate, set it up on Windows or Linux, and deploy it on your own server.">
+  <title>UniMate Documentation</title>
+  <link rel="icon" href="data:image/png;base64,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">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+<svg class="docs-symbols" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="glyph-book" viewBox="0 0 24 24"><path d="M12 6c-2.7-2-5.9-2.6-9-1v14c3.1-1.6 6.3-1 9 1 2.7-2 5.9-2.6 9-1V5c-3.1-1.6-6.3-1-9 1Zm0 0v14"/></symbol>
+  <symbol id="glyph-terminal" viewBox="0 0 24 24"><path d="M5 5h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm2 4 3 3-3 3m6 0h4"/></symbol>
+  <symbol id="glyph-chat" viewBox="0 0 24 24"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H5l1.4-3a7.5 7.5 0 1 1 13.6-4.5Z M9 10h7m-7 3h4"/></symbol>
+  <symbol id="glyph-library" viewBox="0 0 24 24"><path d="M5 4h12a2 2 0 0 1 2 2v13a1 1 0 0 1-1 1H7a3 3 0 0 1-3-3V6a2 2 0 0 1 2-2m13 12H7a3 3 0 0 0-3 3m4-10h7m-7 3h4"/></symbol>
+  <symbol id="glyph-server" viewBox="0 0 24 24"><path d="M5 4h14a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm0 9h14a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2Zm2-5.5h.01M7 16.5h.01"/></symbol>
+  <symbol id="glyph-settings" viewBox="0 0 24 24"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7ZM9.5 3.5h5l.6 2.2 2 .9 2.1-.7 2.5 4.4-1.5 1.6v2.2l1.5 1.6-2.5 4.4-2.1-.7-2 .9-.6 2.2h-5l-.6-2.2-2-.9-2.1.7-2.5-4.4 1.5-1.6v-2.2L2.3 10.3l2.5-4.4 2.1.7 2-.9.6-2.2Z"/></symbol>
+  <symbol id="glyph-help" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM9.4 9a2.6 2.6 0 0 1 5.2 0c0 1.7-2.6 2.1-2.6 3.9m0 3.8h.01"/></symbol>
+  <symbol id="glyph-list" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="glyph-search" viewBox="0 0 24 24"><path d="M21 21l-5.2-5.2M18 11a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z"/></symbol>
+  <symbol id="glyph-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0 0 18h1.2a1.7 1.7 0 0 0 1.3-2.8 1.65 1.65 0 0 1 1.3-2.7H17a4 4 0 0 0 4-4C21 6.8 17 3 12 3Z M7.5 11h.01M10 7.5h.01m4.5 0h.01M17.5 11h.01"/></symbol>
+  <symbol id="glyph-globe" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM3 12h18M12 3c2.3 2.4 3.5 5.4 3.5 9S14.3 18.6 12 21c-2.3-2.4-3.5-5.4-3.5-9S9.7 5.4 12 3z"/></symbol>
+  <symbol id="glyph-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="glyph-close" viewBox="0 0 24 24"><path d="m7 7 10 10M17 7 7 17"/></symbol>
+  <symbol id="glyph-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="glyph-copy" viewBox="0 0 24 24"><path d="M10 8h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-8a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zm6 0V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+  <symbol id="glyph-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+</svg>
+<div class="docs-page">
+  <a class="docs-skip" href="#docs-content" data-ui="skip">Skip to content</a>
+  <header class="docs-topbar">
+    <div class="docs-top-inner">
+      <div class="docs-identity">
+        <button id="menu-trigger" type="button" class="docs-icon-button docs-menu-trigger" aria-haspopup="dialog" aria-label="Browse documentation" title="Browse documentation" data-aria="menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-list"></use></svg></button>
+        <a href="#en-overview" data-topic-link="overview" class="docs-brand" aria-label="UniMate Documentation" data-aria="documentation">
+          <i class="docs-brand-mark" aria-hidden="true"></i><bdi>UniMate</bdi><span data-ui="docs">Docs</span>
+        </a>
+      </div>
+      <button id="search-trigger" type="button" class="docs-search-trigger" aria-haspopup="dialog" aria-keyshortcuts="/" aria-label="Search documentation" title="Search documentation" data-aria="search">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-search"></use></svg><span data-ui="search">Search documentation</span><kbd>/</kbd>
+      </button>
+      <div class="docs-toolbar">
+        <details class="theme-picker" id="theme-picker">
+          <summary class="theme-trigger" aria-label="Theme" title="Theme" data-aria="theme"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-palette"></use></svg></summary>
+          <fieldset class="theme-menu liquid-menu"><legend data-ui="theme">Theme</legend>
+            <label class="theme-option"><input type="radio" name="docs-theme" value="light" checked><span class="theme-swatch" data-swatch="light" aria-hidden="true"></span><span data-theme-en="Light" data-theme-ar="فاتح">Light</span></label>
+            <label class="theme-option"><input type="radio" name="docs-theme" value="lavender"><span class="theme-swatch" data-swatch="lavender" aria-hidden="true"></span><span data-theme-en="Lavender" data-theme-ar="بنفسجي">Lavender</span></label>
+            <label class="theme-option"><input type="radio" name="docs-theme" value="ocean"><span class="theme-swatch" data-swatch="ocean" aria-hidden="true"></span><span data-theme-en="Ocean" data-theme-ar="بحري">Ocean</span></label>
+            <label class="theme-option"><input type="radio" name="docs-theme" value="mint"><span class="theme-swatch" data-swatch="mint" aria-hidden="true"></span><span data-theme-en="Mint" data-theme-ar="نعناعي">Mint</span></label>
+            <label class="theme-option"><input type="radio" name="docs-theme" value="rose"><span class="theme-swatch" data-swatch="rose" aria-hidden="true"></span><span data-theme-en="Rose" data-theme-ar="وردي">Rose</span></label>
+            <label class="theme-option"><input type="radio" name="docs-theme" value="dark"><span class="theme-swatch" data-swatch="dark" aria-hidden="true"></span><span data-theme-en="Dark" data-theme-ar="داكن">Dark</span></label>
+            <label class="theme-option"><input type="radio" name="docs-theme" value="midnight"><span class="theme-swatch" data-swatch="midnight" aria-hidden="true"></span><span data-theme-en="Midnight" data-theme-ar="ليل">Midnight</span></label>
+          </fieldset>
+        </details>
+        <button id="language-switch" type="button" class="language-switch" role="switch" aria-label="Arabic interface" aria-checked="false" data-aria="language">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-globe"></use></svg><span class="language-options" aria-hidden="true"><span class="language-option" lang="en">EN</span><span class="language-option" lang="ar">عربي</span></span>
+        </button>
+        <a id="open-app" class="docs-open" href="https://unimate.alwaysdata.net/chat" data-app="https://unimate.alwaysdata.net/chat" aria-label="Open UniMate" title="Open UniMate" data-aria="openChat"><span data-ui="openChat">Open UniMate</span><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg></a>
+      </div>
+    </div>
+  </header>
+
+  <dialog class="docs-dialog docs-search-dialog" id="search-dialog" aria-labelledby="search-heading">
+    <header class="docs-dialog-header"><h2 id="search-heading" data-ui="search">Search documentation</h2><button class="docs-icon-button" type="button" data-close-dialog aria-label="Close" data-aria="close"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-close"></use></svg></button></header>
+    <form class="docs-search-form" role="search" id="search-form"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-search"></use></svg><input id="docs-query" type="search" maxlength="120" data-aria="search" aria-label="Search documentation" placeholder="Search topics, commands, or settings…"></form>
+    <div class="docs-search-results"><p id="search-caption" class="docs-search-caption">Quick links</p><ul id="search-results"></ul><p class="docs-search-empty" id="search-empty" role="status" hidden></p></div>
+  </dialog>
+
+  <dialog class="docs-dialog docs-menu-dialog" id="menu-dialog" aria-labelledby="docs-menu-heading">
+    <header class="docs-dialog-header"><h2 id="docs-menu-heading" data-ui="menu">Browse documentation</h2><button class="docs-icon-button" type="button" data-close-dialog aria-label="Close" data-aria="close"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-close"></use></svg></button></header>
+    <div id="menu-content"></div>
+  </dialog>
+
+  <div class="docs-layout">
+    <aside class="docs-sidebar">
+      <nav class="docs-nav" lang="en" data-doc-nav="en" aria-label="Documentation navigation">
+  <div class="docs-nav-group"><p>Get started</p><ul>
+    <li><a href="#en-overview" data-topic-link="overview"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-book"></use></svg><span>Overview</span></a></li>
+    <li><a href="#en-quickstart" data-topic-link="quickstart"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-terminal"></use></svg><span>Local setup</span></a></li>
+  </ul></div>
+  <div class="docs-nav-group"><p>Use UniMate</p><ul>
+    <li><a href="#en-chat" data-topic-link="chat"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chat"></use></svg><span>Chat and account</span></a></li>
+    <li><a href="#en-files" data-topic-link="files"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-library"></use></svg><span>Files and PDFs</span></a></li>
+  </ul></div>
+  <div class="docs-nav-group"><p>Self-hosting</p><ul>
+    <li><a href="#en-linux" data-topic-link="linux"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-server"></use></svg><span>Deploy on Linux</span></a></li>
+    <li><a href="#en-configuration" data-topic-link="configuration"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-settings"></use></svg><span>Configuration</span></a></li>
+    <li><a href="#en-troubleshooting" data-topic-link="troubleshooting"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-help"></use></svg><span>Troubleshooting</span></a></li>
+  </ul></div>
+</nav>
+      <nav class="docs-nav" lang="ar" data-doc-nav="ar" aria-label="أقسام التوثيق" hidden>
+  <div class="docs-nav-group"><p>البداية</p><ul>
+    <li><a href="#ar-overview" data-topic-link="overview"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-book"></use></svg><span>نظرة عامة</span></a></li>
+    <li><a href="#ar-quickstart" data-topic-link="quickstart"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-terminal"></use></svg><span>التشغيل المحلي</span></a></li>
+  </ul></div>
+  <div class="docs-nav-group"><p>استخدام UniMate</p><ul>
+    <li><a href="#ar-chat" data-topic-link="chat"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chat"></use></svg><span>الشات والحساب</span></a></li>
+    <li><a href="#ar-files" data-topic-link="files"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-library"></use></svg><span>الملفات والـPDF</span></a></li>
+  </ul></div>
+  <div class="docs-nav-group"><p>الاستضافة الذاتية</p><ul>
+    <li><a href="#ar-linux" data-topic-link="linux"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-server"></use></svg><span>الاستضافة على Linux</span></a></li>
+    <li><a href="#ar-configuration" data-topic-link="configuration"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-settings"></use></svg><span>الإعدادات</span></a></li>
+    <li><a href="#ar-troubleshooting" data-topic-link="troubleshooting"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-help"></use></svg><span>حل المشاكل</span></a></li>
+  </ul></div>
+</nav>
+    </aside>
+    <main class="docs-main" id="docs-content" tabindex="-1">
+<article class="docs-topic" id="en-overview" lang="en" dir="ltr" data-doc-page="overview" data-title="Overview" data-tab-title="UniMate Documentation" data-icon="book">
+  <nav class="docs-breadcrumb" aria-label="Docs"><a href="#en-overview" data-topic-link="overview">Docs</a><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg><span aria-current="page">Overview</span></nav>
+  <header class="docs-hero">
+  <div class="docs-hero-copy"><h1>UniMate documentation</h1><p data-doc-intro>Set up UniMate, learn the tools in your chat, or run your own instance on Linux.</p>
+    <a class="docs-primary" href="#en-quickstart" data-topic-link="quickstart">Local setup<svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg></a>
+  </div>
+  <div class="docs-hero-art" aria-hidden="true"><div class="docs-hero-bot"></div></div>
+</header>
+  <details class="docs-mobile-contents"><summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-list"></use></svg>On this page<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg></summary>
+    <nav aria-label="On this page"><ul><li><a href="#en-overview-guides">Explore the guides</a></li><li><a href="#en-overview-before-you-start">Before you start</a></li></ul></nav>
+  </details>
+  <section id="en-overview-guides" class="docs-section" data-doc-section="guides" aria-labelledby="en-overview-guides-heading">
+    <h2 id="en-overview-guides-heading">Explore the guides</h2>
+    <div class="docs-cards">
+  <a class="docs-card" href="#en-chat" data-topic-link="chat">
+    <div class="docs-card-icons"><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chat"></use></svg></span><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg></div>
+    <h3>Chat and account</h3><p>Create an account, ask your first question, and manage conversations.</p>
+  </a>
+  <a class="docs-card" href="#en-files" data-topic-link="files">
+    <div class="docs-card-icons"><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-library"></use></svg></span><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg></div>
+    <h3>Files and PDFs</h3><p>Attach study material, inspect a source file, or open a PDF directly in chat.</p>
+  </a>
+  <a class="docs-card" href="#en-linux" data-topic-link="linux">
+    <div class="docs-card-icons"><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-server"></use></svg></span><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg></div>
+    <h3>Deploy on Linux</h3><p>Build UniMate for production and serve it over HTTPS from a single Node.js process.</p>
+  </a>
+  <a class="docs-card" href="#en-configuration" data-topic-link="configuration">
+    <div class="docs-card-icons"><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-settings"></use></svg></span><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg></div>
+    <h3>Configuration</h3><p>Choose an AI provider, set your site origin, and keep your data between deployments.</p>
+  </a>
+</div>
+  </section>
+  <section id="en-overview-before-you-start" class="docs-section" data-doc-section="before-you-start" aria-labelledby="en-overview-before-you-start-heading">
+    <h2 id="en-overview-before-you-start-heading">Before you start</h2>
+    <div class="docs-prose">
+<p>If you already have a running UniMate site, you can <a href="https://unimate.alwaysdata.net/login?mode=signup" target="_blank" rel="noopener noreferrer">create an account</a> and go straight to the <a href="#en-chat" data-topic-link="chat">chat guide</a>. To run your own copy, use the project source, Node.js 24.10 or newer, and an API key for a supported provider. UniMate creates its JSON database automatically when it first needs to save data.</p>
+</div>
+  </section>
+  
+</article>
+
+<article class="docs-topic" id="en-quickstart" lang="en" dir="ltr" data-doc-page="quickstart" data-title="Local setup" data-tab-title="Local setup · Docs | UniMate" data-icon="terminal">
+  <nav class="docs-breadcrumb" aria-label="Docs"><a href="#en-overview" data-topic-link="overview">Docs</a><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg><span aria-current="page">Local setup</span></nav>
+  <header class="docs-article-header"><h1>Local setup</h1><p data-doc-intro>Run UniMate on Windows or Linux from a terminal in your project folder.</p></header>
+  <details class="docs-mobile-contents"><summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-list"></use></svg>On this page<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg></summary>
+    <nav aria-label="On this page"><ul><li><a href="#en-quickstart-requirements">Check your tools</a></li><li><a href="#en-quickstart-install">Install dependencies</a></li><li><a href="#en-quickstart-environment">Set your environment</a></li><li><a href="#en-quickstart-start">Start UniMate</a></li></ul></nav>
+  </details>
+  <section id="en-quickstart-requirements" class="docs-section" data-doc-section="requirements" aria-labelledby="en-quickstart-requirements-heading">
+    <h2 id="en-quickstart-requirements-heading">Check your tools</h2>
+    <div class="docs-prose">
+<p>Install <a href="https://nodejs.org/en/download" target="_blank" rel="noopener noreferrer">Node.js 24.10 or newer</a>, which includes npm. Extract or open the project source, then open PowerShell or Bash in the folder containing <code dir="ltr">package.json</code>.</p>
+</div>
+    <div class="code-block">
+  <div class="code-block-header"><bdi>Terminal</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="Copy · Terminal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>Copy</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label="Terminal"><code>node --version
+npm --version</code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>Code selected. Press Ctrl+C or ⌘C to copy.</p>
+</div>
+  </section>
+  <section id="en-quickstart-install" class="docs-section" data-doc-section="install" aria-labelledby="en-quickstart-install-heading">
+    <h2 id="en-quickstart-install-heading">Install dependencies</h2>
+    <div class="docs-prose">
+<p>Use the commands for your operating system. They install the locked dependencies and create <code dir="ltr">.env.local</code> from the example when the file is missing.</p>
+</div>
+    <div class="docs-os">
+  <div class="docs-tabs" role="group" aria-label="Operating system"><button type="button" data-shell-button="powershell" aria-pressed="true">Windows</button><button type="button" data-shell-button="localLinux" aria-pressed="false">Linux</button></div>
+  <div data-shell-panel="powershell"><div class="code-block">
+  <div class="code-block-header"><bdi>PowerShell</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="Copy · PowerShell"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>Copy</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label="PowerShell"><code>npm ci
+if (-not (Test-Path .env.local)) { Copy-Item .env.example .env.local }</code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>Code selected. Press Ctrl+C or ⌘C to copy.</p>
+</div></div>
+  <div data-shell-panel="localLinux"><div class="code-block">
+  <div class="code-block-header"><bdi>Bash</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="Copy · Bash"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>Copy</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label="Bash"><code>npm ci
+<span class="hljs-keyword">if</span> [ ! -f .env.local ]; <span class="hljs-keyword">then</span> <span class="hljs-built_in">cp</span> .env.example .env.local; <span class="hljs-keyword">fi</span></code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>Code selected. Press Ctrl+C or ⌘C to copy.</p>
+</div></div>
+</div>
+  </section>
+  <section id="en-quickstart-environment" class="docs-section" data-doc-section="environment" aria-labelledby="en-quickstart-environment-heading">
+    <h2 id="en-quickstart-environment-heading">Set your environment</h2>
+    <div class="docs-prose">
+<p>Open <code dir="ltr">.env.local</code>. For the default OpenRouter setup, replace the sample value below with your own key. Match <code dir="ltr">APP_URL</code> to the address you will actually open in the browser.</p>
+</div>
+    <div class="code-block">
+  <div class="code-block-header"><bdi>.env.local</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="Copy · .env.local"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>Copy</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label=".env.local"><code><span class="hljs-attr">APP_URL</span>=http://localhost:<span class="hljs-number">3000</span>
+<span class="hljs-attr">MODEL_PROVIDER</span>=openrouter
+<span class="hljs-attr">OPENROUTER_API_KEY</span>=replace-with-your-key</code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>Code selected. Press Ctrl+C or ⌘C to copy.</p>
+</div>
+    <div class="docs-prose">
+<p>See <a href="#en-configuration" data-topic-link="configuration">Configuration</a> for the other providers and the optional database path.</p>
+</div>
+  </section>
+  <section id="en-quickstart-start" class="docs-section" data-doc-section="start" aria-labelledby="en-quickstart-start-heading">
+    <h2 id="en-quickstart-start-heading">Start UniMate</h2>
+    <div class="docs-prose">
+<p>Start the development server, then open <a href="http://localhost:3000" target="_blank" rel="noopener noreferrer">http://localhost:3000</a>. Create a UniMate account with your Gmail address and send a short message to check your provider connection.</p>
+</div>
+    <div class="code-block">
+  <div class="code-block-header"><bdi>Terminal</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="Copy · Terminal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>Copy</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label="Terminal"><code>npm run dev</code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>Code selected. Press Ctrl+C or ⌘C to copy.</p>
+</div>
+    <div class="docs-prose">
+<p>For a local production preview, stop the development server, then run these commands from the same folder.</p>
+</div>
+    <div class="code-block">
+  <div class="code-block-header"><bdi>Terminal</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="Copy · Terminal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>Copy</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label="Terminal"><code>npm run build
+npm start</code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>Code selected. Press Ctrl+C or ⌘C to copy.</p>
+</div>
+  </section>
+  <nav class="docs-pager" aria-label="Guide navigation"><a class="docs-previous" href="#en-overview" data-topic-link="overview"><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg><span><small>Previous</small><strong>Overview</strong></span></a><a class="docs-next" href="#en-chat" data-topic-link="chat"><span><small>Next</small><strong>Chat and account</strong></span><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg></a></nav>
+</article>
+
+<article class="docs-topic" id="en-chat" lang="en" dir="ltr" data-doc-page="chat" data-title="Chat and account" data-tab-title="Chat and account · Docs | UniMate" data-icon="chat">
+  <nav class="docs-breadcrumb" aria-label="Docs"><a href="#en-overview" data-topic-link="overview">Docs</a><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg><span aria-current="page">Chat and account</span></nav>
+  <header class="docs-article-header"><h1>Chat and account</h1><p data-doc-intro>Create an account, ask your first question, and manage conversations.</p></header>
+  <details class="docs-mobile-contents"><summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-list"></use></svg>On this page<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg></summary>
+    <nav aria-label="On this page"><ul><li><a href="#en-chat-account">Create your account</a></li><li><a href="#en-chat-first-message">Send your first message</a></li><li><a href="#en-chat-conversation">Work with conversations</a></li><li><a href="#en-chat-shortcuts">Keyboard shortcuts</a></li></ul></nav>
+  </details>
+  <section id="en-chat-account" class="docs-section" data-doc-section="account" aria-labelledby="en-chat-account-heading">
+    <h2 id="en-chat-account-heading">Create your account</h2>
+    <div class="docs-prose">
+<p>Open <a href="https://unimate.alwaysdata.net/login?mode=signup" target="_blank" rel="noopener noreferrer">Create an account</a>. Enter a username, Gmail address, and a password with at least 15 characters. The phone field already displays <code dir="ltr">+20</code>. Enter 10 digits starting with <code dir="ltr">10</code>, <code dir="ltr">11</code>, <code dir="ltr">12</code>, or <code dir="ltr">15</code> and leave out the leading zero. The chat opens after you register. For your next session, use your Gmail address and password. Gmail aliases with dots or a plus tag refer to the same UniMate account.</p>
+<p>Open <strong>Student profile</strong> in the sidebar to set your department, year, campus, and preferred reply style. <strong>Account settings</strong> contains your username, email, password, and account deletion controls.</p>
+</div>
+  </section>
+  <section id="en-chat-first-message" class="docs-section" data-doc-section="first-message" aria-labelledby="en-chat-first-message-heading">
+    <h2 id="en-chat-first-message-heading">Send your first message</h2>
+    <div class="docs-prose">
+<p>Select <strong>New chat</strong>, type a message, and send it. Try “Explain a Python for loop with one example, then give me a practice question.” The reply appears as it is generated. Use <strong>Stop response</strong> to interrupt a reply.</p>
+<p>Open <strong>+</strong> or type <code dir="ltr">/</code> in the empty message box to see files, study prompts, and thinking options. <strong>Deep thinking</strong> and <strong>Extended thinking</strong> give harder questions more time. The microphone button adds dictation to your draft on compatible browsers with microphone permission.</p>
+</div>
+  </section>
+  <section id="en-chat-conversation" class="docs-section" data-doc-section="conversation" aria-labelledby="en-chat-conversation-heading">
+    <h2 id="en-chat-conversation-heading">Work with conversations</h2>
+    <div class="docs-prose">
+<ul>
+<li>Choose a title in <strong>Chat history</strong> to resume it. Use its actions menu to fork or delete the conversation.</li>
+<li><strong>Edit message</strong> opens a new version with the edited prompt. <strong>Regenerate response</strong> updates the reply inside the current chat. Use <strong>Fork from this message</strong> to branch from that point.</li>
+<li><strong>Compare two responses</strong> asks for a different reply. When both replies are available, select the one you want to keep.</li>
+<li><strong>Compact chat</strong> summarizes earlier context in long conversations. Open <strong>Show earlier messages</strong> in the thread whenever you need those messages again.</li>
+</ul>
+</div>
+  </section>
+  <section id="en-chat-shortcuts" class="docs-section" data-doc-section="shortcuts" aria-labelledby="en-chat-shortcuts-heading">
+    <h2 id="en-chat-shortcuts-heading">Keyboard shortcuts</h2>
+    <div class="docs-table-scroll" tabindex="0" role="region" aria-label="Shortcut">
+  <table class="docs-table docs-shortcut-table"><thead><tr><th scope="col">Action</th><th scope="col">Shortcut</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Search chat history</th><td><span class="docs-keys" dir="ltr"><span><kbd>Ctrl</kbd> + <kbd>K</kbd></span><span aria-hidden="true">/</span><span><kbd>⌘</kbd> + <kbd>K</kbd></span></span></td></tr>
+    <tr><th scope="row">Start a new chat</th><td><span class="docs-keys" dir="ltr"><span><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>N</kbd></span></span></td></tr>
+    <tr><th scope="row">Toggle the sidebar</th><td><span class="docs-keys" dir="ltr"><span><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>B</kbd></span></span></td></tr>
+    <tr><th scope="row">Open quick commands in an empty composer</th><td><span class="docs-keys" dir="ltr"><span><kbd>/</kbd></span></span></td></tr>
+    <tr><th scope="row">Send a message on desktop</th><td><span class="docs-keys" dir="ltr"><span><kbd>Enter</kbd></span></span></td></tr>
+    <tr><th scope="row">Insert a line break on desktop</th><td><span class="docs-keys" dir="ltr"><span><kbd>Shift</kbd> + <kbd>Enter</kbd></span></span></td></tr>
+    <tr><th scope="row">Open the actions menu on a focused chat in history</th><td><span class="docs-keys" dir="ltr"><span><kbd>Shift</kbd> + <kbd>F10</kbd></span></span></td></tr>
+  </tbody></table>
+</div>
+  </section>
+  <nav class="docs-pager" aria-label="Guide navigation"><a class="docs-previous" href="#en-quickstart" data-topic-link="quickstart"><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg><span><small>Previous</small><strong>Local setup</strong></span></a><a class="docs-next" href="#en-files" data-topic-link="files"><span><small>Next</small><strong>Files and PDFs</strong></span><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg></a></nav>
+</article>
+
+<article class="docs-topic" id="en-files" lang="en" dir="ltr" data-doc-page="files" data-title="Files and PDFs" data-tab-title="Files and PDFs · Docs | UniMate" data-icon="library">
+  <nav class="docs-breadcrumb" aria-label="Docs"><a href="#en-overview" data-topic-link="overview">Docs</a><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg><span aria-current="page">Files and PDFs</span></nav>
+  <header class="docs-article-header"><h1>Files and PDFs</h1><p data-doc-intro>Attach study material, inspect a source file, or open a PDF directly in chat.</p></header>
+  <details class="docs-mobile-contents"><summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-list"></use></svg>On this page<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg></summary>
+    <nav aria-label="On this page"><ul><li><a href="#en-files-upload">Attach a file</a></li><li><a href="#en-files-pdf-viewer">Read a PDF</a></li><li><a href="#en-files-code-and-images">Preview code and images</a></li></ul></nav>
+  </details>
+  <section id="en-files-upload" class="docs-section" data-doc-section="upload" aria-labelledby="en-files-upload-heading">
+    <h2 id="en-files-upload-heading">Attach a file</h2>
+    <div class="docs-prose">
+<p>Open <strong>+</strong> and choose <strong>Attach a file</strong> or <strong>Attach a photo</strong>. You can also drop a file into the chat or paste an image from the clipboard. Click the attachment in the composer to preview it when supported. Send the file with a question that says what to look for.</p>
+<p>UniMate accepts one attachment per message and up to 1 GiB per file, subject to available storage on your host. Supported material includes PDFs, text and source code, Markdown, Word documents, PowerPoint, spreadsheets, and common image formats.</p>
+</div>
+  </section>
+  <section id="en-files-pdf-viewer" class="docs-section" data-doc-section="pdf-viewer" aria-labelledby="en-files-pdf-viewer-heading">
+    <h2 id="en-files-pdf-viewer-heading">Read a PDF</h2>
+    <div class="docs-prose">
+<p>Click the PDF attachment to open the viewer. Use the arrow buttons or type a page number and press <strong>Enter</strong>. The toolbar also lets you zoom or fit the page to the available width.</p>
+<p>Ask about a specific range in long documents, for example “Summarize pages 8–12.” UniMate can read native PDF text and use Arabic or English OCR for up to three scanned pages per request. If an older upload opens as extracted text, upload the original again to use the page viewer.</p>
+</div>
+  </section>
+  <section id="en-files-code-and-images" class="docs-section" data-doc-section="code-and-images" aria-labelledby="en-files-code-and-images-heading">
+    <h2 id="en-files-code-and-images-heading">Preview code and images</h2>
+    <div class="docs-prose">
+<p>Source files such as <code dir="ltr">.py</code>, <code dir="ltr">.css</code>, <code dir="ltr">.cs</code>, and <code dir="ltr">.php</code> open with syntax highlighting and a copy button. Markdown offers formatted and source views. Long text attachments may show an excerpt.</p>
+<p>Open an image to zoom. Before sending it, use <strong>Edit image</strong> to crop or draw over the part you want UniMate to review.</p>
+</div>
+  </section>
+  <nav class="docs-pager" aria-label="Guide navigation"><a class="docs-previous" href="#en-chat" data-topic-link="chat"><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg><span><small>Previous</small><strong>Chat and account</strong></span></a><a class="docs-next" href="#en-linux" data-topic-link="linux"><span><small>Next</small><strong>Deploy on Linux</strong></span><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg></a></nav>
+</article>
+
+<article class="docs-topic" id="en-linux" lang="en" dir="ltr" data-doc-page="linux" data-title="Deploy on Linux" data-tab-title="Deploy on Linux · Docs | UniMate" data-icon="server">
+  <nav class="docs-breadcrumb" aria-label="Docs"><a href="#en-overview" data-topic-link="overview">Docs</a><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg><span aria-current="page">Deploy on Linux</span></nav>
+  <header class="docs-article-header"><h1>Deploy on Linux</h1><p data-doc-intro>Build UniMate for production and serve it over HTTPS from a single Node.js process.</p></header>
+  <details class="docs-mobile-contents"><summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-list"></use></svg>On this page<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg></summary>
+    <nav aria-label="On this page"><ul><li><a href="#en-linux-runtime">Prepare the server</a></li><li><a href="#en-linux-production-env">Configure production</a></li><li><a href="#en-linux-build">Build and run</a></li><li><a href="#en-linux-service">Keep UniMate running</a></li><li><a href="#en-linux-https">Proxy HTTPS requests</a></li><li><a href="#en-linux-managed-hosting">Run on managed hosting</a></li></ul></nav>
+  </details>
+  <section id="en-linux-runtime" class="docs-section" data-doc-section="runtime" aria-labelledby="en-linux-runtime-heading">
+    <h2 id="en-linux-runtime-heading">Prepare the server</h2>
+    <div class="docs-prose">
+<p>Use Node.js 24.10 or newer. If you use <a href="https://github.com/nvm-sh/nvm#installing-and-updating" target="_blank" rel="noopener noreferrer">nvm</a>, run the commands below after installing nvm. Upload the project source and open its folder, which contains <code dir="ltr">package.json</code>.</p>
+</div>
+    <div class="code-block">
+  <div class="code-block-header"><bdi>Bash</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="Copy · Bash"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>Copy</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label="Bash"><code>nvm install 24
+nvm use 24
+node --version</code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>Code selected. Press Ctrl+C or ⌘C to copy.</p>
+</div>
+  </section>
+  <section id="en-linux-production-env" class="docs-section" data-doc-section="production-env" aria-labelledby="en-linux-production-env-heading">
+    <h2 id="en-linux-production-env-heading">Configure production</h2>
+    <div class="docs-prose">
+<p>Install the locked dependencies and create <code dir="ltr">.env.production.local</code> in the project folder when it is missing.</p>
+</div>
+    <div class="code-block">
+  <div class="code-block-header"><bdi>Bash</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="Copy · Bash"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>Copy</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label="Bash"><code>npm ci
+<span class="hljs-keyword">if</span> [ ! -f .env.production.local ]; <span class="hljs-keyword">then</span> <span class="hljs-built_in">cp</span> .env.example .env.production.local; <span class="hljs-keyword">fi</span></code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>Code selected. Press Ctrl+C or ⌘C to copy.</p>
+</div>
+    <div class="docs-prose">
+<p>Set your own HTTPS domain and your provider key. Run UniMate as a user that can write to the <a href="#en-configuration-storage" data-topic-link="configuration" data-anchor="storage">private data directory</a>.</p>
+</div>
+    <div class="code-block">
+  <div class="code-block-header"><bdi>.env.production.local</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="Copy · .env.production.local"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>Copy</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label=".env.production.local"><code><span class="hljs-attr">APP_URL</span>=https://unimate.example.com
+<span class="hljs-attr">MODEL_PROVIDER</span>=openrouter
+<span class="hljs-attr">OPENROUTER_API_KEY</span>=replace-with-your-key
+<span class="hljs-comment"># UNIMATE_DB_PATH=/srv/unimate/.data/unimate.json</span></code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>Code selected. Press Ctrl+C or ⌘C to copy.</p>
+</div>
+  </section>
+  <section id="en-linux-build" class="docs-section" data-doc-section="build" aria-labelledby="en-linux-build-heading">
+    <h2 id="en-linux-build-heading">Build and run</h2>
+    <div class="docs-prose">
+<p>Use the commands below when a reverse proxy on the same server will handle HTTPS. Run one Node.js process per JSON database from the project directory.</p>
+</div>
+    <div class="code-block">
+  <div class="code-block-header"><bdi>Bash</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="Copy · Bash"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>Copy</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label="Bash"><code>npm run build
+npm start -- --hostname 127.0.0.1 --port 3000</code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>Code selected. Press Ctrl+C or ⌘C to copy.</p>
+</div>
+  </section>
+  <section id="en-linux-service" class="docs-section" data-doc-section="service" aria-labelledby="en-linux-service-heading">
+    <h2 id="en-linux-service-heading">Keep UniMate running</h2>
+    <div class="docs-prose">
+<p>On a server you manage with systemd, use the following example in <code dir="ltr">/etc/systemd/system/unimate.service</code>. Replace the user, project directory, and Node.js path with your own. Run <code dir="ltr">command -v node</code> as the service user to find the installed executable.</p>
+</div>
+    <div class="code-block">
+  <div class="code-block-header"><bdi>unimate.service</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="Copy · unimate.service"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>Copy</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label="unimate.service"><code><span class="hljs-section">[Unit]</span>
+<span class="hljs-attr">Description</span>=UniMate
+<span class="hljs-attr">After</span>=network.target
+
+<span class="hljs-section">[Service]</span>
+<span class="hljs-attr">User</span>=unimate
+<span class="hljs-attr">WorkingDirectory</span>=/srv/unimate
+<span class="hljs-attr">ExecStart</span>=/usr/bin/node /srv/unimate/node_modules/next/dist/bin/next start --hostname <span class="hljs-number">127.0</span>.<span class="hljs-number">0.1</span> --port <span class="hljs-number">3000</span>
+<span class="hljs-attr">Restart</span>=<span class="hljs-literal">on</span>-failure
+
+<span class="hljs-section">[Install]</span>
+<span class="hljs-attr">WantedBy</span>=multi-user.target</code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>Code selected. Press Ctrl+C or ⌘C to copy.</p>
+</div>
+    <div class="docs-prose">
+<p>Stop any manually started UniMate process before enabling the service on the same port.</p>
+</div>
+    <div class="code-block">
+  <div class="code-block-header"><bdi>Bash</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="Copy · Bash"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>Copy</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label="Bash"><code><span class="hljs-built_in">sudo</span> systemctl daemon-reload
+<span class="hljs-built_in">sudo</span> systemctl <span class="hljs-built_in">enable</span> --now unimate</code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>Code selected. Press Ctrl+C or ⌘C to copy.</p>
+</div>
+  </section>
+  <section id="en-linux-https" class="docs-section" data-doc-section="https" aria-labelledby="en-linux-https-heading">
+    <h2 id="en-linux-https-heading">Proxy HTTPS requests</h2>
+    <div class="docs-prose">
+<p>If you use NGINX, put this location block inside the HTTPS server block for your domain. Disabling response buffering lets chat replies arrive as they are generated. The per-request size covers the app’s 4 MiB upload chunks.</p>
+</div>
+    <div class="code-block">
+  <div class="code-block-header"><bdi>NGINX</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="Copy · NGINX"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>Copy</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label="NGINX"><code>location / {
+    proxy_pass http://127.0.0.1:3000;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_buffering off;
+    proxy_read_timeout 180s;
+    client_max_body_size 8m;
+}</code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>Code selected. Press Ctrl+C or ⌘C to copy.</p>
+</div>
+    <div class="docs-prose">
+<p>After checking your NGINX configuration with <code dir="ltr">nginx -t</code> and reloading it, open the HTTPS site and test sign-in, a chat reply, and a file upload.</p>
+</div>
+  </section>
+  <section id="en-linux-managed-hosting" class="docs-section" data-doc-section="managed-hosting" aria-labelledby="en-linux-managed-hosting-heading">
+    <h2 id="en-linux-managed-hosting-heading">Run on managed hosting</h2>
+    <div class="docs-prose">
+<p>Set the working directory to the project folder and set your environment variables in the hosting panel or <code dir="ltr">.env.production.local</code>. Use the address and port supplied by the host. For example, Alwaysdata provides <code dir="ltr">$IP</code> and <code dir="ltr">$PORT</code>.</p>
+</div>
+    <div class="code-block">
+  <div class="code-block-header"><bdi>Node.js</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="Copy · Node.js"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>Copy</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label="Node.js"><code>node ./node_modules/next/dist/bin/next start --hostname <span class="hljs-string">&quot;<span class="hljs-variable">$IP</span>&quot;</span> --port <span class="hljs-string">&quot;<span class="hljs-variable">$PORT</span>&quot;</span></code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>Code selected. Press Ctrl+C or ⌘C to copy.</p>
+</div>
+    <div class="docs-prose">
+<p>If the running service cannot find Node.js, use the full path to the host’s Node.js binary. Rebuild and restart the site when you deploy new source files.</p>
+</div>
+  </section>
+  <nav class="docs-pager" aria-label="Guide navigation"><a class="docs-previous" href="#en-files" data-topic-link="files"><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg><span><small>Previous</small><strong>Files and PDFs</strong></span></a><a class="docs-next" href="#en-configuration" data-topic-link="configuration"><span><small>Next</small><strong>Configuration</strong></span><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg></a></nav>
+</article>
+
+<article class="docs-topic" id="en-configuration" lang="en" dir="ltr" data-doc-page="configuration" data-title="Configuration" data-tab-title="Configuration · Docs | UniMate" data-icon="settings">
+  <nav class="docs-breadcrumb" aria-label="Docs"><a href="#en-overview" data-topic-link="overview">Docs</a><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg><span aria-current="page">Configuration</span></nav>
+  <header class="docs-article-header"><h1>Configuration</h1><p data-doc-intro>Choose an AI provider, set your site origin, and keep your data between deployments.</p></header>
+  <details class="docs-mobile-contents"><summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-list"></use></svg>On this page<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg></summary>
+    <nav aria-label="On this page"><ul><li><a href="#en-configuration-variables">Environment variables</a></li><li><a href="#en-configuration-origin">Set the browser origin</a></li><li><a href="#en-configuration-storage">Database and files</a></li></ul></nav>
+  </details>
+  <section id="en-configuration-variables" class="docs-section" data-doc-section="variables" aria-labelledby="en-configuration-variables-heading">
+    <h2 id="en-configuration-variables-heading">Environment variables</h2>
+    <div class="docs-prose">
+<p>Use <code dir="ltr">.env.local</code> for development and <code dir="ltr">.env.production.local</code> or the host’s environment settings for production. An environment variable set by the hosting service takes priority over the file. Keep your provider key server-side and restart UniMate after changing the environment.</p>
+</div>
+    <div class="docs-table-scroll" tabindex="0" role="region" aria-label="Variable">
+  <table class="docs-table docs-environment-table"><thead><tr><th scope="col">Variable</th><th scope="col">Purpose</th></tr></thead>
+  <tbody>
+    <tr><th scope="row"><code dir="ltr">APP_URL</code></th><td><div class="docs-prose">
+<p>The exact browser origin. Use <code dir="ltr">http://localhost:3000</code> for local development or your public HTTPS origin on a server.</p>
+</div></td></tr>
+    <tr><th scope="row"><code dir="ltr">MODEL_PROVIDER</code></th><td><div class="docs-prose">
+<p>One of <code dir="ltr">openrouter</code> (default), <code dir="ltr">gemini</code>, or <code dir="ltr">kiosapi</code>.</p>
+</div></td></tr>
+    <tr><th scope="row"><code dir="ltr">OPENROUTER_API_KEY</code></th><td><div class="docs-prose">
+<p>Server key when <code dir="ltr">MODEL_PROVIDER=openrouter</code>.</p>
+</div></td></tr>
+    <tr><th scope="row"><code dir="ltr">GEMINI_API_KEY</code></th><td><div class="docs-prose">
+<p>Server key when <code dir="ltr">MODEL_PROVIDER=gemini</code>.</p>
+</div></td></tr>
+    <tr><th scope="row"><code dir="ltr">KIOS_API_KEY</code></th><td><div class="docs-prose">
+<p>Server key when <code dir="ltr">MODEL_PROVIDER=kiosapi</code>.</p>
+</div></td></tr>
+    <tr><th scope="row"><code dir="ltr">UNIMATE_DB_PATH</code></th><td><div class="docs-prose">
+<p>Optional private JSON path. The default is <code dir="ltr">.data/unimate.json</code>.</p>
+</div></td></tr>
+    <tr><th scope="row"><code dir="ltr">TRUST_PROXY</code></th><td><div class="docs-prose">
+<p>Optional. Set to <code dir="ltr">1</code> only behind a trusted proxy that replaces <code dir="ltr">X-Real-IP</code> and prevents direct access to Node.js.</p>
+</div></td></tr>
+  </tbody></table>
+</div>
+  </section>
+  <section id="en-configuration-origin" class="docs-section" data-doc-section="origin" aria-labelledby="en-configuration-origin-heading">
+    <h2 id="en-configuration-origin-heading">Set the browser origin</h2>
+    <div class="docs-prose">
+<p><code dir="ltr">APP_URL</code> must match the scheme, hostname, and port used in the address bar. For example, <code dir="ltr">http://localhost:3000</code> and <code dir="ltr">http://127.0.0.1:3000</code> are different origins. On public hosting, use the full HTTPS origin without a page path.</p>
+</div>
+  </section>
+  <section id="en-configuration-storage" class="docs-section" data-doc-section="storage" aria-labelledby="en-configuration-storage-heading">
+    <h2 id="en-configuration-storage-heading">Database and files</h2>
+    <div class="docs-prose">
+<p>UniMate creates <code dir="ltr">.data/unimate.json</code> automatically when the first account or another operation needs storage. Keep the JSON file and its parent directory writable by the app. The optional <code dir="ltr">UNIMATE_DB_PATH</code> lets you use an absolute path on a persistent volume outside <code dir="ltr">public</code>.</p>
+<p>Back up <code dir="ltr">unimate.json</code> and the neighboring <code dir="ltr">pdf-attachments</code> directory together to preserve conversations and the original PDFs. <code dir="ltr">upload-staging</code> is temporary storage. Keep one Node.js process per JSON database.</p>
+</div>
+  </section>
+  <nav class="docs-pager" aria-label="Guide navigation"><a class="docs-previous" href="#en-linux" data-topic-link="linux"><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg><span><small>Previous</small><strong>Deploy on Linux</strong></span></a><a class="docs-next" href="#en-troubleshooting" data-topic-link="troubleshooting"><span><small>Next</small><strong>Troubleshooting</strong></span><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg></a></nav>
+</article>
+
+<article class="docs-topic" id="en-troubleshooting" lang="en" dir="ltr" data-doc-page="troubleshooting" data-title="Troubleshooting" data-tab-title="Troubleshooting · Docs | UniMate" data-icon="help">
+  <nav class="docs-breadcrumb" aria-label="Docs"><a href="#en-overview" data-topic-link="overview">Docs</a><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg><span aria-current="page">Troubleshooting</span></nav>
+  <header class="docs-article-header"><h1>Troubleshooting</h1><p data-doc-intro>Find the setting to check when sign-in, chat, uploads, or deployment fails.</p></header>
+  <details class="docs-mobile-contents"><summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-list"></use></svg>On this page<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg></summary>
+    <nav aria-label="On this page"><ul><li><a href="#en-troubleshooting-login-403">Sign-in returns 403</a></li><li><a href="#en-troubleshooting-chat-error">The chat cannot respond</a></li><li><a href="#en-troubleshooting-startup">The application will not start</a></li><li><a href="#en-troubleshooting-database">The database cannot be written</a></li><li><a href="#en-troubleshooting-uploads-and-voice">Uploads or dictation fail</a></li></ul></nav>
+  </details>
+  <section id="en-troubleshooting-login-403" class="docs-section" data-doc-section="login-403" aria-labelledby="en-troubleshooting-login-403-heading">
+    <h2 id="en-troubleshooting-login-403-heading">Sign-in returns 403</h2>
+    <div class="docs-prose">
+<p>Compare the URL in the browser with <a href="#en-configuration-origin" data-topic-link="configuration" data-anchor="origin">APP_URL</a>. Use the exact HTTPS origin on hosting and the matching local origin during testing. Restart the Node.js service after updating it.</p>
+</div>
+  </section>
+  <section id="en-troubleshooting-chat-error" class="docs-section" data-doc-section="chat-error" aria-labelledby="en-troubleshooting-chat-error-heading">
+    <h2 id="en-troubleshooting-chat-error-heading">The chat cannot respond</h2>
+    <div class="docs-prose">
+<p>Check that <code dir="ltr">MODEL_PROVIDER</code> is one of the supported values and its matching API key is set on the running server. An upstream <code dir="ltr">401</code> points to the provider credentials. A <code dir="ltr">429</code> can indicate a rate limit. Check the application log, then reopen the conversation and retry the latest failed reply.</p>
+</div>
+  </section>
+  <section id="en-troubleshooting-startup" class="docs-section" data-doc-section="startup" aria-labelledby="en-troubleshooting-startup-heading">
+    <h2 id="en-troubleshooting-startup-heading">The application will not start</h2>
+    <div class="docs-prose">
+<p>Confirm <code dir="ltr">node --version</code> shows 24.10 or newer. Run <code dir="ltr">npm ci</code> and <code dir="ltr">npm run build</code> in the project folder before starting production. Exit code <code dir="ltr">127</code> on Linux usually means the service could not find a command. Use the full path to the installed Node.js binary in its start command.</p>
+</div>
+  </section>
+  <section id="en-troubleshooting-database" class="docs-section" data-doc-section="database" aria-labelledby="en-troubleshooting-database-heading">
+    <h2 id="en-troubleshooting-database-heading">The database cannot be written</h2>
+    <div class="docs-prose">
+<p>Check the app user’s write access to <code dir="ltr">.data</code> or the parent directory of <code dir="ltr">UNIMATE_DB_PATH</code>. Check available disk space and keep the path on a persistent volume. If the log reports invalid JSON, restore a valid backup.</p>
+</div>
+  </section>
+  <section id="en-troubleshooting-uploads-and-voice" class="docs-section" data-doc-section="uploads-and-voice" aria-labelledby="en-troubleshooting-uploads-and-voice-heading">
+    <h2 id="en-troubleshooting-uploads-and-voice-heading">Uploads or dictation fail</h2>
+    <div class="docs-prose">
+<p>Check free space when an upload stops. For reverse proxies, allow requests large enough for the app’s 4 MiB chunks. When OCR takes too long, ask for a smaller PDF page range. For dictation, use HTTPS or localhost, allow microphone access, and check that your browser supports speech recognition.</p>
+</div>
+  </section>
+  <nav class="docs-pager" aria-label="Guide navigation"><a class="docs-previous" href="#en-configuration" data-topic-link="configuration"><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg><span><small>Previous</small><strong>Configuration</strong></span></a></nav>
+</article>
+
+<article class="docs-topic" id="ar-overview" lang="ar" dir="rtl" data-doc-page="overview" data-title="نظرة عامة" data-tab-title="توثيق UniMate" data-icon="book" hidden>
+  <nav class="docs-breadcrumb" aria-label="التوثيق"><a href="#ar-overview" data-topic-link="overview">التوثيق</a><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg><span aria-current="page">نظرة عامة</span></nav>
+  <header class="docs-hero">
+  <div class="docs-hero-copy"><h1>توثيق UniMate</h1><p data-doc-intro>شغّل UniMate على جهازك، اتعرّف على أدوات الشات، أو ارفع نسختك على سيرفر Linux.</p>
+    <a class="docs-primary" href="#ar-quickstart" data-topic-link="quickstart">التشغيل المحلي<svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg></a>
+  </div>
+  <div class="docs-hero-art" aria-hidden="true"><div class="docs-hero-bot"></div></div>
+</header>
+  <details class="docs-mobile-contents"><summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-list"></use></svg>في الصفحة دي<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg></summary>
+    <nav aria-label="في الصفحة دي"><ul><li><a href="#ar-overview-guides">أدلة الاستخدام والتشغيل</a></li><li><a href="#ar-overview-before-you-start">قبل ما تبدأ</a></li></ul></nav>
+  </details>
+  <section id="ar-overview-guides" class="docs-section" data-doc-section="guides" aria-labelledby="ar-overview-guides-heading">
+    <h2 id="ar-overview-guides-heading">أدلة الاستخدام والتشغيل</h2>
+    <div class="docs-cards">
+  <a class="docs-card" href="#ar-chat" data-topic-link="chat">
+    <div class="docs-card-icons"><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chat"></use></svg></span><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg></div>
+    <h3>الشات والحساب</h3><p>اعمل حساب، ابعت أول سؤال، واتعلّم ترجع للمحادثات وتديرها.</p>
+  </a>
+  <a class="docs-card" href="#ar-files" data-topic-link="files">
+    <div class="docs-card-icons"><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-library"></use></svg></span><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg></div>
+    <h3>الملفات والـPDF</h3><p>ارفق مذكّرة أو ملف كود، وافتح صفحات الـPDF من جوّه الشات.</p>
+  </a>
+  <a class="docs-card" href="#ar-linux" data-topic-link="linux">
+    <div class="docs-card-icons"><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-server"></use></svg></span><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg></div>
+    <h3>الاستضافة على Linux</h3><p>ابنِ نسخة الإنتاج وشغّلها على HTTPS باستخدام عملية Node.js واحدة.</p>
+  </a>
+  <a class="docs-card" href="#ar-configuration" data-topic-link="configuration">
+    <div class="docs-card-icons"><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-settings"></use></svg></span><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg></div>
+    <h3>الإعدادات</h3><p>اختار مزوّد الشات، اضبط عنوان الموقع، واحفظ بياناتك بين التحديثات.</p>
+  </a>
+</div>
+  </section>
+  <section id="ar-overview-before-you-start" class="docs-section" data-doc-section="before-you-start" aria-labelledby="ar-overview-before-you-start-heading">
+    <h2 id="ar-overview-before-you-start-heading">قبل ما تبدأ</h2>
+    <div class="docs-prose">
+<p>لو عندك موقع UniMate شغّال، تقدر <a href="https://unimate.alwaysdata.net/login?mode=signup&amp;lang=ar" target="_blank" rel="noopener noreferrer">تعمل حساب</a> وتدخل على <a href="#ar-chat" data-topic-link="chat">دليل الشات</a>. عشان تشغّل نسختك، جهّز سورس المشروع وNode.js إصدار 24.10 أو أحدث ومفتاح API من مزوّد مدعوم. UniMate بيعمل ملف قاعدة البيانات تلقائيًا أول ما يحتاج يحفظ بيانات.</p>
+</div>
+  </section>
+  
+</article>
+
+<article class="docs-topic" id="ar-quickstart" lang="ar" dir="rtl" data-doc-page="quickstart" data-title="التشغيل المحلي" data-tab-title="التشغيل المحلي · التوثيق | UniMate" data-icon="terminal" hidden>
+  <nav class="docs-breadcrumb" aria-label="التوثيق"><a href="#ar-overview" data-topic-link="overview">التوثيق</a><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg><span aria-current="page">التشغيل المحلي</span></nav>
+  <header class="docs-article-header"><h1>التشغيل المحلي</h1><p data-doc-intro>شغّل UniMate على Windows أو Linux من التيرمنال جوّه فولدر المشروع.</p></header>
+  <details class="docs-mobile-contents"><summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-list"></use></svg>في الصفحة دي<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg></summary>
+    <nav aria-label="في الصفحة دي"><ul><li><a href="#ar-quickstart-requirements">جهّز أدوات التشغيل</a></li><li><a href="#ar-quickstart-install">ثبّت المكتبات</a></li><li><a href="#ar-quickstart-environment">ظبّط ملف البيئة</a></li><li><a href="#ar-quickstart-start">شغّل UniMate</a></li></ul></nav>
+  </details>
+  <section id="ar-quickstart-requirements" class="docs-section" data-doc-section="requirements" aria-labelledby="ar-quickstart-requirements-heading">
+    <h2 id="ar-quickstart-requirements-heading">جهّز أدوات التشغيل</h2>
+    <div class="docs-prose">
+<p>نزّل <a href="https://nodejs.org/en/download" target="_blank" rel="noopener noreferrer">Node.js إصدار 24.10 أو أحدث</a>، وnpm هيتثبّت معاه. فكّ سورس المشروع أو افتح فولدره، وشغّل PowerShell أو Bash في نفس المكان اللي فيه ملف <code dir="ltr">package.json</code>.</p>
+</div>
+    <div class="code-block">
+  <div class="code-block-header"><bdi>Terminal</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="نسخ · Terminal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>نسخ</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label="Terminal"><code>node --version
+npm --version</code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>حددنا النص. اضغط Ctrl+C أو ⌘C عشان تنسخه.</p>
+</div>
+  </section>
+  <section id="ar-quickstart-install" class="docs-section" data-doc-section="install" aria-labelledby="ar-quickstart-install-heading">
+    <h2 id="ar-quickstart-install-heading">ثبّت المكتبات</h2>
+    <div class="docs-prose">
+<p>اختار نظام التشغيل. الأوامر بتثبّت إصدارات المكتبات الخاصة بالمشروع وبتعمل <code dir="ltr">.env.local</code> من ملف المثال لو مش موجود.</p>
+</div>
+    <div class="docs-os">
+  <div class="docs-tabs" role="group" aria-label="نظام التشغيل"><button type="button" data-shell-button="powershell" aria-pressed="true">Windows</button><button type="button" data-shell-button="localLinux" aria-pressed="false">Linux</button></div>
+  <div data-shell-panel="powershell"><div class="code-block">
+  <div class="code-block-header"><bdi>PowerShell</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="نسخ · PowerShell"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>نسخ</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label="PowerShell"><code>npm ci
+if (-not (Test-Path .env.local)) { Copy-Item .env.example .env.local }</code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>حددنا النص. اضغط Ctrl+C أو ⌘C عشان تنسخه.</p>
+</div></div>
+  <div data-shell-panel="localLinux"><div class="code-block">
+  <div class="code-block-header"><bdi>Bash</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="نسخ · Bash"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>نسخ</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label="Bash"><code>npm ci
+<span class="hljs-keyword">if</span> [ ! -f .env.local ]; <span class="hljs-keyword">then</span> <span class="hljs-built_in">cp</span> .env.example .env.local; <span class="hljs-keyword">fi</span></code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>حددنا النص. اضغط Ctrl+C أو ⌘C عشان تنسخه.</p>
+</div></div>
+</div>
+  </section>
+  <section id="ar-quickstart-environment" class="docs-section" data-doc-section="environment" aria-labelledby="ar-quickstart-environment-heading">
+    <h2 id="ar-quickstart-environment-heading">ظبّط ملف البيئة</h2>
+    <div class="docs-prose">
+<p>افتح <code dir="ltr">.env.local</code>. لو هتستخدم OpenRouter، بدّل القيمة في المثال بمفتاحك. خلي <code dir="ltr">APP_URL</code> مطابق للعنوان اللي هتفتحه في المتصفح.</p>
+</div>
+    <div class="code-block">
+  <div class="code-block-header"><bdi>.env.local</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="نسخ · .env.local"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>نسخ</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label=".env.local"><code><span class="hljs-attr">APP_URL</span>=http://localhost:<span class="hljs-number">3000</span>
+<span class="hljs-attr">MODEL_PROVIDER</span>=openrouter
+<span class="hljs-attr">OPENROUTER_API_KEY</span>=replace-with-your-key</code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>حددنا النص. اضغط Ctrl+C أو ⌘C عشان تنسخه.</p>
+</div>
+    <div class="docs-prose">
+<p>هتلاقي باقي المزوّدين ومسار الداتا بيز الاختياري في صفحة <a href="#ar-configuration" data-topic-link="configuration">الإعدادات</a>.</p>
+</div>
+  </section>
+  <section id="ar-quickstart-start" class="docs-section" data-doc-section="start" aria-labelledby="ar-quickstart-start-heading">
+    <h2 id="ar-quickstart-start-heading">شغّل UniMate</h2>
+    <div class="docs-prose">
+<p>شغّل سيرفر التطوير وافتح <a href="http://localhost:3000" target="_blank" rel="noopener noreferrer">http://localhost:3000</a>. اعمل حساب UniMate ببريد Gmail وابعت رسالة قصيرة عشان تجرّب اتصال الشات.</p>
+</div>
+    <div class="code-block">
+  <div class="code-block-header"><bdi>Terminal</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="نسخ · Terminal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>نسخ</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label="Terminal"><code>npm run dev</code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>حددنا النص. اضغط Ctrl+C أو ⌘C عشان تنسخه.</p>
+</div>
+    <div class="docs-prose">
+<p>لو عايز تجرّب نسخة الإنتاج محليًا، اقفل سيرفر التطوير وشغّل الأوامر دي من نفس الفولدر.</p>
+</div>
+    <div class="code-block">
+  <div class="code-block-header"><bdi>Terminal</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="نسخ · Terminal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>نسخ</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label="Terminal"><code>npm run build
+npm start</code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>حددنا النص. اضغط Ctrl+C أو ⌘C عشان تنسخه.</p>
+</div>
+  </section>
+  <nav class="docs-pager" aria-label="التنقّل بين الأدلة"><a class="docs-previous" href="#ar-overview" data-topic-link="overview"><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg><span><small>السابق</small><strong>نظرة عامة</strong></span></a><a class="docs-next" href="#ar-chat" data-topic-link="chat"><span><small>التالي</small><strong>الشات والحساب</strong></span><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg></a></nav>
+</article>
+
+<article class="docs-topic" id="ar-chat" lang="ar" dir="rtl" data-doc-page="chat" data-title="الشات والحساب" data-tab-title="الشات والحساب · التوثيق | UniMate" data-icon="chat" hidden>
+  <nav class="docs-breadcrumb" aria-label="التوثيق"><a href="#ar-overview" data-topic-link="overview">التوثيق</a><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg><span aria-current="page">الشات والحساب</span></nav>
+  <header class="docs-article-header"><h1>الشات والحساب</h1><p data-doc-intro>اعمل حساب، ابعت أول سؤال، واتعلّم ترجع للمحادثات وتديرها.</p></header>
+  <details class="docs-mobile-contents"><summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-list"></use></svg>في الصفحة دي<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg></summary>
+    <nav aria-label="في الصفحة دي"><ul><li><a href="#ar-chat-account">اعمل حسابك</a></li><li><a href="#ar-chat-first-message">ابعت أول رسالة</a></li><li><a href="#ar-chat-conversation">اشتغل على المحادثات</a></li><li><a href="#ar-chat-shortcuts">اختصارات الكيبورد</a></li></ul></nav>
+  </details>
+  <section id="ar-chat-account" class="docs-section" data-doc-section="account" aria-labelledby="ar-chat-account-heading">
+    <h2 id="ar-chat-account-heading">اعمل حسابك</h2>
+    <div class="docs-prose">
+<p>افتح <a href="https://unimate.alwaysdata.net/login?mode=signup&amp;lang=ar" target="_blank" rel="noopener noreferrer">إنشاء الحساب</a>. اكتب اسم المستخدم وبريد Gmail وكلمة مرور من ١٥ حرف على الأقل. خانة الرقم فيها <code dir="ltr">+20</code> ثابت. اكتب ١٠ أرقام تبدأ بـ<code dir="ltr">10</code> أو <code dir="ltr">11</code> أو <code dir="ltr">12</code> أو <code dir="ltr">15</code> من غير صفر في الأول. الشات هيفتح بعد التسجيل. بعد كده سجّل الدخول بنفس Gmail وكلمة المرور. اختلاف النقط أو إضافة علامة زائد في عنوان Gmail بيرجع لنفس الحساب.</p>
+<p>من السايدبار، افتح <strong>الملف الدراسي</strong> عشان تختار قسمك وفرقتك وطريقة الرد اللي تفضّلها. من <strong>إعدادات الحساب</strong> تقدر تغيّر الاسم أو الإيميل أو كلمة المرور أو تمسح الحساب.</p>
+</div>
+  </section>
+  <section id="ar-chat-first-message" class="docs-section" data-doc-section="first-message" aria-labelledby="ar-chat-first-message-heading">
+    <h2 id="ar-chat-first-message-heading">ابعت أول رسالة</h2>
+    <div class="docs-prose">
+<p>اختار <strong>محادثة جديدة</strong> وابعت سؤالك. جرّب «اشرحلي الـfor loop في Python بمثال، وبعدها اسألني سؤال تدريب». الرد بيظهر وهو بيتكتب. لو عايز توقفه، اضغط <strong>إيقاف الرد</strong>.</p>
+<p>افتح <strong>+</strong> أو اكتب <code dir="ltr">/</code> في خانة الرسالة وهي فاضية عشان تظهر أدوات الملفات والمراجعة والتفكير. اختار <strong>تفكير عميق</strong> أو <strong>تفكير ممتد</strong> للأسئلة اللي محتاجة وقت أكتر. زرار الميكروفون بيحوّل كلامك لنص في خانة الرسالة لو متصفحك بيدعم الإملاء الصوتي وسمحت له بالميكروفون.</p>
+</div>
+  </section>
+  <section id="ar-chat-conversation" class="docs-section" data-doc-section="conversation" aria-labelledby="ar-chat-conversation-heading">
+    <h2 id="ar-chat-conversation-heading">اشتغل على المحادثات</h2>
+    <div class="docs-prose">
+<ul>
+<li>افتح أي محادثة من <strong>سجل المحادثات</strong> عشان تكمّلها. من قائمة إجراءات المحادثة تقدر تعمل نسخة متفرعة أو تمسحها.</li>
+<li><strong>تعديل الرسالة</strong> بيفتح نسخة جديدة بالرسالة المعدّلة، و<strong>إعادة توليد الرد</strong> بتحدّث الرد في نفس الشات. اختار <strong>اعمل فرع من الرسالة دي</strong> عشان تبدأ نسخة من النقطة دي.</li>
+<li><strong>قارن ردّين</strong> بتطلب رد مختلف. لما الردين يبقوا متاحين، اختار الرد اللي عايز تحتفظ بيه.</li>
+<li><strong>اختصار سياق الشات</strong> بيلخّص السياق القديم في المحادثات الطويلة. افتح <strong>اظهر الرسائل القديمة</strong> عشان ترجع للرسائل الأصلية.</li>
+</ul>
+</div>
+  </section>
+  <section id="ar-chat-shortcuts" class="docs-section" data-doc-section="shortcuts" aria-labelledby="ar-chat-shortcuts-heading">
+    <h2 id="ar-chat-shortcuts-heading">اختصارات الكيبورد</h2>
+    <div class="docs-table-scroll" tabindex="0" role="region" aria-label="الاختصار">
+  <table class="docs-table docs-shortcut-table"><thead><tr><th scope="col">الإجراء</th><th scope="col">الاختصار</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">البحث في سجل المحادثات</th><td><span class="docs-keys" dir="ltr"><span><kbd>Ctrl</kbd> + <kbd>K</kbd></span><span aria-hidden="true">/</span><span><kbd>⌘</kbd> + <kbd>K</kbd></span></span></td></tr>
+    <tr><th scope="row">بدء محادثة جديدة</th><td><span class="docs-keys" dir="ltr"><span><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>N</kbd></span></span></td></tr>
+    <tr><th scope="row">طي أو فتح السايدبار</th><td><span class="docs-keys" dir="ltr"><span><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>B</kbd></span></span></td></tr>
+    <tr><th scope="row">فتح الأوامر السريعة من خانة رسالة فاضية</th><td><span class="docs-keys" dir="ltr"><span><kbd>/</kbd></span></span></td></tr>
+    <tr><th scope="row">إرسال الرسالة على الكمبيوتر</th><td><span class="docs-keys" dir="ltr"><span><kbd>Enter</kbd></span></span></td></tr>
+    <tr><th scope="row">إضافة سطر جديد على الكمبيوتر</th><td><span class="docs-keys" dir="ltr"><span><kbd>Shift</kbd> + <kbd>Enter</kbd></span></span></td></tr>
+    <tr><th scope="row">فتح قائمة الإجراءات لمحادثة عليها التركيز في السجل</th><td><span class="docs-keys" dir="ltr"><span><kbd>Shift</kbd> + <kbd>F10</kbd></span></span></td></tr>
+  </tbody></table>
+</div>
+  </section>
+  <nav class="docs-pager" aria-label="التنقّل بين الأدلة"><a class="docs-previous" href="#ar-quickstart" data-topic-link="quickstart"><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg><span><small>السابق</small><strong>التشغيل المحلي</strong></span></a><a class="docs-next" href="#ar-files" data-topic-link="files"><span><small>التالي</small><strong>الملفات والـPDF</strong></span><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg></a></nav>
+</article>
+
+<article class="docs-topic" id="ar-files" lang="ar" dir="rtl" data-doc-page="files" data-title="الملفات والـPDF" data-tab-title="الملفات والـPDF · التوثيق | UniMate" data-icon="library" hidden>
+  <nav class="docs-breadcrumb" aria-label="التوثيق"><a href="#ar-overview" data-topic-link="overview">التوثيق</a><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg><span aria-current="page">الملفات والـPDF</span></nav>
+  <header class="docs-article-header"><h1>الملفات والـPDF</h1><p data-doc-intro>ارفق مذكّرة أو ملف كود، وافتح صفحات الـPDF من جوّه الشات.</p></header>
+  <details class="docs-mobile-contents"><summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-list"></use></svg>في الصفحة دي<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg></summary>
+    <nav aria-label="في الصفحة دي"><ul><li><a href="#ar-files-upload">ارفق ملف</a></li><li><a href="#ar-files-pdf-viewer">افتح PDF</a></li><li><a href="#ar-files-code-and-images">عاين الكود والصور</a></li></ul></nav>
+  </details>
+  <section id="ar-files-upload" class="docs-section" data-doc-section="upload" aria-labelledby="ar-files-upload-heading">
+    <h2 id="ar-files-upload-heading">ارفق ملف</h2>
+    <div class="docs-prose">
+<p>اضغط <strong>+</strong> واختار <strong>إرفاق ملف</strong> أو <strong>إرفاق صورة</strong>. تقدر تسحب الملف للشات أو تلزق صورة من الحافظة. اضغط على المرفق في خانة الرسالة عشان تعاينه لو النوع مدعوم. ابعته مع سؤال يوضح الجزء اللي عايز تراجعه.</p>
+<p>تقدر ترفق ملف واحد في كل رسالة بحجم لحد ١ جيبيبايت حسب المساحة المتاحة على الاستضافة. الأنواع المدعومة تشمل PDF وMarkdown والنصوص وملفات الكود وWord وPowerPoint والجداول والصور الشائعة.</p>
+</div>
+  </section>
+  <section id="ar-files-pdf-viewer" class="docs-section" data-doc-section="pdf-viewer" aria-labelledby="ar-files-pdf-viewer-heading">
+    <h2 id="ar-files-pdf-viewer-heading">افتح PDF</h2>
+    <div class="docs-prose">
+<p>اضغط على ملف الـPDF عشان تفتحه في العارض. تنقّل بالأسهم أو اكتب رقم صفحة واضغط <strong>Enter</strong>. من نفس الشريط تقدر تكبّر أو تصغّر أو تظبط الصفحة على عرض العارض.</p>
+<p>لو المستند طويل، اطلب صفحات محددة زي «لخّص الصفحات من ٨ لـ١٢». UniMate بيقرأ النص الموجود في الملف ويقدر يستخدم OCR بالعربي أو الإنجليزي لما الصفحات تبقى صور، لحد ثلاث صفحات ممسوحة في الطلب الواحد. لو ملف PDF قديم بيفتح كنص مستخرج، ارفع الأصل تاني عشان تشوف الصفحات في العارض.</p>
+</div>
+  </section>
+  <section id="ar-files-code-and-images" class="docs-section" data-doc-section="code-and-images" aria-labelledby="ar-files-code-and-images-heading">
+    <h2 id="ar-files-code-and-images-heading">عاين الكود والصور</h2>
+    <div class="docs-prose">
+<p>ملفات زي <code dir="ltr">.py</code> و<code dir="ltr">.css</code> و<code dir="ltr">.cs</code> و<code dir="ltr">.php</code> بتتفتح بتلوين حسب اللغة وزر نسخ. في Markdown تقدر تتنقل بين العرض المنسّق والنص الأصلي. في الملفات النصية الطويلة، المعاينة ممكن تعرض جزء من الملف.</p>
+<p>افتح الصورة عشان تكبّرها. قبل الإرسال، استخدم <strong>تعديل الصورة</strong> عشان تقصّها أو تعلّم على الجزء اللي عايز UniMate يركّز عليه.</p>
+</div>
+  </section>
+  <nav class="docs-pager" aria-label="التنقّل بين الأدلة"><a class="docs-previous" href="#ar-chat" data-topic-link="chat"><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg><span><small>السابق</small><strong>الشات والحساب</strong></span></a><a class="docs-next" href="#ar-linux" data-topic-link="linux"><span><small>التالي</small><strong>الاستضافة على Linux</strong></span><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg></a></nav>
+</article>
+
+<article class="docs-topic" id="ar-linux" lang="ar" dir="rtl" data-doc-page="linux" data-title="الاستضافة على Linux" data-tab-title="الاستضافة على Linux · التوثيق | UniMate" data-icon="server" hidden>
+  <nav class="docs-breadcrumb" aria-label="التوثيق"><a href="#ar-overview" data-topic-link="overview">التوثيق</a><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg><span aria-current="page">الاستضافة على Linux</span></nav>
+  <header class="docs-article-header"><h1>الاستضافة على Linux</h1><p data-doc-intro>ابنِ نسخة الإنتاج وشغّلها على HTTPS باستخدام عملية Node.js واحدة.</p></header>
+  <details class="docs-mobile-contents"><summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-list"></use></svg>في الصفحة دي<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg></summary>
+    <nav aria-label="في الصفحة دي"><ul><li><a href="#ar-linux-runtime">جهّز السيرفر</a></li><li><a href="#ar-linux-production-env">ظبّط بيئة الإنتاج</a></li><li><a href="#ar-linux-build">اعمل البِلد وشغّل الموقع</a></li><li><a href="#ar-linux-service">خلّي التطبيق شغّال</a></li><li><a href="#ar-linux-https">وصّل الدومين بـHTTPS</a></li><li><a href="#ar-linux-managed-hosting">استخدم لوحة الاستضافة</a></li></ul></nav>
+  </details>
+  <section id="ar-linux-runtime" class="docs-section" data-doc-section="runtime" aria-labelledby="ar-linux-runtime-heading">
+    <h2 id="ar-linux-runtime-heading">جهّز السيرفر</h2>
+    <div class="docs-prose">
+<p>استخدم Node.js إصدار 24.10 أو أحدث. لو بتستخدم <a href="https://github.com/nvm-sh/nvm#installing-and-updating" target="_blank" rel="noopener noreferrer">nvm</a>، ثبّته وبعدين نفّذ الأوامر دي. ارفع سورس المشروع وافتح الفولدر اللي فيه <code dir="ltr">package.json</code>.</p>
+</div>
+    <div class="code-block">
+  <div class="code-block-header"><bdi>Bash</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="نسخ · Bash"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>نسخ</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label="Bash"><code>nvm install 24
+nvm use 24
+node --version</code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>حددنا النص. اضغط Ctrl+C أو ⌘C عشان تنسخه.</p>
+</div>
+  </section>
+  <section id="ar-linux-production-env" class="docs-section" data-doc-section="production-env" aria-labelledby="ar-linux-production-env-heading">
+    <h2 id="ar-linux-production-env-heading">ظبّط بيئة الإنتاج</h2>
+    <div class="docs-prose">
+<p>ثبّت المكتبات واعمل ملف <code dir="ltr">.env.production.local</code> جوّه فولدر المشروع لو مش موجود.</p>
+</div>
+    <div class="code-block">
+  <div class="code-block-header"><bdi>Bash</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="نسخ · Bash"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>نسخ</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label="Bash"><code>npm ci
+<span class="hljs-keyword">if</span> [ ! -f .env.production.local ]; <span class="hljs-keyword">then</span> <span class="hljs-built_in">cp</span> .env.example .env.production.local; <span class="hljs-keyword">fi</span></code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>حددنا النص. اضغط Ctrl+C أو ⌘C عشان تنسخه.</p>
+</div>
+    <div class="docs-prose">
+<p>حط الدومين بتاعك بـHTTPS ومفتاح مزوّد الشات. شغّل UniMate بمستخدم عنده صلاحية كتابة في <a href="#ar-configuration-storage" data-topic-link="configuration" data-anchor="storage">مسار البيانات الخاص</a>.</p>
+</div>
+    <div class="code-block">
+  <div class="code-block-header"><bdi>.env.production.local</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="نسخ · .env.production.local"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>نسخ</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label=".env.production.local"><code><span class="hljs-attr">APP_URL</span>=https://unimate.example.com
+<span class="hljs-attr">MODEL_PROVIDER</span>=openrouter
+<span class="hljs-attr">OPENROUTER_API_KEY</span>=replace-with-your-key
+<span class="hljs-comment"># UNIMATE_DB_PATH=/srv/unimate/.data/unimate.json</span></code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>حددنا النص. اضغط Ctrl+C أو ⌘C عشان تنسخه.</p>
+</div>
+  </section>
+  <section id="ar-linux-build" class="docs-section" data-doc-section="build" aria-labelledby="ar-linux-build-heading">
+    <h2 id="ar-linux-build-heading">اعمل البِلد وشغّل الموقع</h2>
+    <div class="docs-prose">
+<p>استخدم الأوامر دي لو فيه وكيل عكسي على نفس السيرفر هيتولى HTTPS. شغّل عملية Node.js واحدة لكل ملف JSON من فولدر المشروع.</p>
+</div>
+    <div class="code-block">
+  <div class="code-block-header"><bdi>Bash</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="نسخ · Bash"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>نسخ</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label="Bash"><code>npm run build
+npm start -- --hostname 127.0.0.1 --port 3000</code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>حددنا النص. اضغط Ctrl+C أو ⌘C عشان تنسخه.</p>
+</div>
+  </section>
+  <section id="ar-linux-service" class="docs-section" data-doc-section="service" aria-labelledby="ar-linux-service-heading">
+    <h2 id="ar-linux-service-heading">خلّي التطبيق شغّال</h2>
+    <div class="docs-prose">
+<p>لو بتدير السيرفر بـsystemd، استخدم المثال ده في <code dir="ltr">/etc/systemd/system/unimate.service</code>. بدّل اسم المستخدم وفولدر المشروع ومسار Node.js حسب سيرفرك. استخدم <code dir="ltr">command -v node</code> من حساب مستخدم الخدمة عشان تعرف مسار Node.js.</p>
+</div>
+    <div class="code-block">
+  <div class="code-block-header"><bdi>unimate.service</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="نسخ · unimate.service"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>نسخ</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label="unimate.service"><code><span class="hljs-section">[Unit]</span>
+<span class="hljs-attr">Description</span>=UniMate
+<span class="hljs-attr">After</span>=network.target
+
+<span class="hljs-section">[Service]</span>
+<span class="hljs-attr">User</span>=unimate
+<span class="hljs-attr">WorkingDirectory</span>=/srv/unimate
+<span class="hljs-attr">ExecStart</span>=/usr/bin/node /srv/unimate/node_modules/next/dist/bin/next start --hostname <span class="hljs-number">127.0</span>.<span class="hljs-number">0.1</span> --port <span class="hljs-number">3000</span>
+<span class="hljs-attr">Restart</span>=<span class="hljs-literal">on</span>-failure
+
+<span class="hljs-section">[Install]</span>
+<span class="hljs-attr">WantedBy</span>=multi-user.target</code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>حددنا النص. اضغط Ctrl+C أو ⌘C عشان تنسخه.</p>
+</div>
+    <div class="docs-prose">
+<p>لو فيه نسخة شغّالة يدويًا على نفس البورت، وقّفها قبل تفعيل الخدمة.</p>
+</div>
+    <div class="code-block">
+  <div class="code-block-header"><bdi>Bash</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="نسخ · Bash"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>نسخ</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label="Bash"><code><span class="hljs-built_in">sudo</span> systemctl daemon-reload
+<span class="hljs-built_in">sudo</span> systemctl <span class="hljs-built_in">enable</span> --now unimate</code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>حددنا النص. اضغط Ctrl+C أو ⌘C عشان تنسخه.</p>
+</div>
+  </section>
+  <section id="ar-linux-https" class="docs-section" data-doc-section="https" aria-labelledby="ar-linux-https-heading">
+    <h2 id="ar-linux-https-heading">وصّل الدومين بـHTTPS</h2>
+    <div class="docs-prose">
+<p>لو بتستخدم NGINX، حط الجزء ده جوّه إعدادات السيرفر الخاص بدومينك على HTTPS. تعطيل تخزين الرد مؤقتًا بيسمح للرد يظهر وهو بيتكتب. حجم الطلب المحدد هنا بيسمح بمرور أجزاء الرفع اللي حجمها ٤ ميبيبايت.</p>
+</div>
+    <div class="code-block">
+  <div class="code-block-header"><bdi>NGINX</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="نسخ · NGINX"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>نسخ</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label="NGINX"><code>location / {
+    proxy_pass http://127.0.0.1:3000;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_buffering off;
+    proxy_read_timeout 180s;
+    client_max_body_size 8m;
+}</code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>حددنا النص. اضغط Ctrl+C أو ⌘C عشان تنسخه.</p>
+</div>
+    <div class="docs-prose">
+<p>بعد ما تراجع الإعدادات بـ<code dir="ltr">nginx -t</code> وتعيد تحميلها، افتح الموقع بـHTTPS وجرّب تسجيل الدخول واستقبال رد ورفع ملف.</p>
+</div>
+  </section>
+  <section id="ar-linux-managed-hosting" class="docs-section" data-doc-section="managed-hosting" aria-labelledby="ar-linux-managed-hosting-heading">
+    <h2 id="ar-linux-managed-hosting-heading">استخدم لوحة الاستضافة</h2>
+    <div class="docs-prose">
+<p>حدّد فولدر المشروع مكان التشغيل. حط متغيرات البيئة في لوحة الاستضافة أو في <code dir="ltr">.env.production.local</code>. استخدم عنوان الربط والبورت اللي بتحددهم الاستضافة. في Alwaysdata مثلًا، هتستخدم <code dir="ltr">$IP</code> و<code dir="ltr">$PORT</code>.</p>
+</div>
+    <div class="code-block">
+  <div class="code-block-header"><bdi>Node.js</bdi><button type="button" class="code-copy-button" data-copy-code aria-label="نسخ · Node.js"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-copy"></use></svg><span>نسخ</span></button><span class="sr-only" role="status" data-copy-status></span></div>
+  <pre dir="ltr" tabindex="0" aria-label="Node.js"><code>node ./node_modules/next/dist/bin/next start --hostname <span class="hljs-string">&quot;<span class="hljs-variable">$IP</span>&quot;</span> --port <span class="hljs-string">&quot;<span class="hljs-variable">$PORT</span>&quot;</span></code></pre>
+  <p class="code-copy-selection" data-copy-hint hidden>حددنا النص. اضغط Ctrl+C أو ⌘C عشان تنسخه.</p>
+</div>
+    <div class="docs-prose">
+<p>لو خدمة التشغيل مش لاقية Node.js، استخدم المسار الكامل للنسخة الموجودة على السيرفر. اعمل Build وRestart للموقع بعد رفع تحديث للسورس.</p>
+</div>
+  </section>
+  <nav class="docs-pager" aria-label="التنقّل بين الأدلة"><a class="docs-previous" href="#ar-files" data-topic-link="files"><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg><span><small>السابق</small><strong>الملفات والـPDF</strong></span></a><a class="docs-next" href="#ar-configuration" data-topic-link="configuration"><span><small>التالي</small><strong>الإعدادات</strong></span><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg></a></nav>
+</article>
+
+<article class="docs-topic" id="ar-configuration" lang="ar" dir="rtl" data-doc-page="configuration" data-title="الإعدادات" data-tab-title="الإعدادات · التوثيق | UniMate" data-icon="settings" hidden>
+  <nav class="docs-breadcrumb" aria-label="التوثيق"><a href="#ar-overview" data-topic-link="overview">التوثيق</a><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg><span aria-current="page">الإعدادات</span></nav>
+  <header class="docs-article-header"><h1>الإعدادات</h1><p data-doc-intro>اختار مزوّد الشات، اضبط عنوان الموقع، واحفظ بياناتك بين التحديثات.</p></header>
+  <details class="docs-mobile-contents"><summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-list"></use></svg>في الصفحة دي<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg></summary>
+    <nav aria-label="في الصفحة دي"><ul><li><a href="#ar-configuration-variables">متغيرات البيئة</a></li><li><a href="#ar-configuration-origin">اضبط عنوان الموقع</a></li><li><a href="#ar-configuration-storage">الداتا بيز والملفات</a></li></ul></nav>
+  </details>
+  <section id="ar-configuration-variables" class="docs-section" data-doc-section="variables" aria-labelledby="ar-configuration-variables-heading">
+    <h2 id="ar-configuration-variables-heading">متغيرات البيئة</h2>
+    <div class="docs-prose">
+<p>استخدم <code dir="ltr">.env.local</code> للتطوير، و<code dir="ltr">.env.production.local</code> أو لوحة إعدادات الاستضافة للإنتاج. لو نفس المتغيّر موجود في لوحة الاستضافة والملف، قيمة الاستضافة بتتقرأ الأول. خلي مفتاح الـAPI على السيرفر واعمل Restart بعد تعديل الإعدادات.</p>
+</div>
+    <div class="docs-table-scroll" tabindex="0" role="region" aria-label="المتغيّر">
+  <table class="docs-table docs-environment-table"><thead><tr><th scope="col">المتغيّر</th><th scope="col">الاستخدام</th></tr></thead>
+  <tbody>
+    <tr><th scope="row"><code dir="ltr">APP_URL</code></th><td><div class="docs-prose">
+<p>عنوان الموقع المطابق لشريط المتصفح. استخدم <code dir="ltr">http://localhost:3000</code> محليًا أو عنوان موقعك العام بـHTTPS على الاستضافة.</p>
+</div></td></tr>
+    <tr><th scope="row"><code dir="ltr">MODEL_PROVIDER</code></th><td><div class="docs-prose">
+<p>اختار <code dir="ltr">openrouter</code> (الافتراضي) أو <code dir="ltr">gemini</code> أو <code dir="ltr">kiosapi</code>.</p>
+</div></td></tr>
+    <tr><th scope="row"><code dir="ltr">OPENROUTER_API_KEY</code></th><td><div class="docs-prose">
+<p>مفتاح السيرفر لو اخترت <code dir="ltr">MODEL_PROVIDER=openrouter</code>.</p>
+</div></td></tr>
+    <tr><th scope="row"><code dir="ltr">GEMINI_API_KEY</code></th><td><div class="docs-prose">
+<p>مفتاح السيرفر لو اخترت <code dir="ltr">MODEL_PROVIDER=gemini</code>.</p>
+</div></td></tr>
+    <tr><th scope="row"><code dir="ltr">KIOS_API_KEY</code></th><td><div class="docs-prose">
+<p>مفتاح السيرفر لو اخترت <code dir="ltr">MODEL_PROVIDER=kiosapi</code>.</p>
+</div></td></tr>
+    <tr><th scope="row"><code dir="ltr">UNIMATE_DB_PATH</code></th><td><div class="docs-prose">
+<p>مسار اختياري لملف JSON خاص. المسار الافتراضي هو <code dir="ltr">.data/unimate.json</code>.</p>
+</div></td></tr>
+    <tr><th scope="row"><code dir="ltr">TRUST_PROXY</code></th><td><div class="docs-prose">
+<p>اختياري. استخدم <code dir="ltr">1</code> بس لو عندك وكيل عكسي موثوق بيستبدل <code dir="ltr">X-Real-IP</code> وبيمنع الوصول المباشر لسيرفر Node.js.</p>
+</div></td></tr>
+  </tbody></table>
+</div>
+  </section>
+  <section id="ar-configuration-origin" class="docs-section" data-doc-section="origin" aria-labelledby="ar-configuration-origin-heading">
+    <h2 id="ar-configuration-origin-heading">اضبط عنوان الموقع</h2>
+    <div class="docs-prose">
+<p>لازم <code dir="ltr">APP_URL</code> يطابق البروتوكول واسم الموقع والبورت اللي ظاهرين في المتصفح. مثلًا <code dir="ltr">http://localhost:3000</code> و<code dir="ltr">http://127.0.0.1:3000</code> عنوانين مختلفين. على الاستضافة العامة، استخدم الدومين كامل بـHTTPS ومن غير مسار صفحة.</p>
+</div>
+  </section>
+  <section id="ar-configuration-storage" class="docs-section" data-doc-section="storage" aria-labelledby="ar-configuration-storage-heading">
+    <h2 id="ar-configuration-storage-heading">الداتا بيز والملفات</h2>
+    <div class="docs-prose">
+<p>UniMate بيعمل <code dir="ltr">.data/unimate.json</code> تلقائيًا أول ما حساب أو عملية محتاجة تخزين. المستخدم اللي بيشغّل التطبيق محتاج صلاحية كتابة على الملف والفولدر. لو عايز تخزّنه على مساحة دائمة، حط المسار الكامل في <code dir="ltr">UNIMATE_DB_PATH</code> خارج فولدر <code dir="ltr">public</code>.</p>
+<p>خد نسخة احتياطية من <code dir="ltr">unimate.json</code> وفولدر <code dir="ltr">pdf-attachments</code> اللي جنبه عشان تحتفظ بالشات وملفات الـPDF الأصلية. فولدر <code dir="ltr">upload-staging</code> للرفع المؤقت. شغّل عملية Node.js واحدة لكل ملف داتا بيز.</p>
+</div>
+  </section>
+  <nav class="docs-pager" aria-label="التنقّل بين الأدلة"><a class="docs-previous" href="#ar-linux" data-topic-link="linux"><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg><span><small>السابق</small><strong>الاستضافة على Linux</strong></span></a><a class="docs-next" href="#ar-troubleshooting" data-topic-link="troubleshooting"><span><small>التالي</small><strong>حل المشاكل</strong></span><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg></a></nav>
+</article>
+
+<article class="docs-topic" id="ar-troubleshooting" lang="ar" dir="rtl" data-doc-page="troubleshooting" data-title="حل المشاكل" data-tab-title="حل المشاكل · التوثيق | UniMate" data-icon="help" hidden>
+  <nav class="docs-breadcrumb" aria-label="التوثيق"><a href="#ar-overview" data-topic-link="overview">التوثيق</a><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg><span aria-current="page">حل المشاكل</span></nav>
+  <header class="docs-article-header"><h1>حل المشاكل</h1><p data-doc-intro>اعرف تراجع إيه لو تسجيل الدخول أو الشات أو الرفع أو التشغيل وقف.</p></header>
+  <details class="docs-mobile-contents"><summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-list"></use></svg>في الصفحة دي<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-chevron"></use></svg></summary>
+    <nav aria-label="في الصفحة دي"><ul><li><a href="#ar-troubleshooting-login-403">تسجيل الدخول بيرجّع 403</a></li><li><a href="#ar-troubleshooting-chat-error">الشات مش بيرد</a></li><li><a href="#ar-troubleshooting-startup">التطبيق مش بيبدأ</a></li><li><a href="#ar-troubleshooting-database">الداتا بيز مش بتتحفظ</a></li><li><a href="#ar-troubleshooting-uploads-and-voice">مشكلة في الرفع أو الصوت</a></li></ul></nav>
+  </details>
+  <section id="ar-troubleshooting-login-403" class="docs-section" data-doc-section="login-403" aria-labelledby="ar-troubleshooting-login-403-heading">
+    <h2 id="ar-troubleshooting-login-403-heading">تسجيل الدخول بيرجّع 403</h2>
+    <div class="docs-prose">
+<p>قارن العنوان في شريط المتصفح بقيمة <a href="#ar-configuration-origin" data-topic-link="configuration" data-anchor="origin">APP_URL</a>. على الاستضافة حط عنوان الموقع الفعلي بـHTTPS، وفي الاختبار المحلي استخدم نفس عنوان المتصفح. اعمل Restart لخدمة Node.js بعد التغيير.</p>
+</div>
+  </section>
+  <section id="ar-troubleshooting-chat-error" class="docs-section" data-doc-section="chat-error" aria-labelledby="ar-troubleshooting-chat-error-heading">
+    <h2 id="ar-troubleshooting-chat-error-heading">الشات مش بيرد</h2>
+    <div class="docs-prose">
+<p>اتأكد إن <code dir="ltr">MODEL_PROVIDER</code> متظبط وإن مفتاحه موجود على السيرفر. لو سجل التطبيق فيه <code dir="ltr">401</code> من المزوّد، راجع المفتاح. لو فيه <code dir="ltr">429</code>، ممكن تكون وصلت لحد الطلبات. بعد حل المشكلة افتح المحادثة وجرّب آخر رد وقف.</p>
+</div>
+  </section>
+  <section id="ar-troubleshooting-startup" class="docs-section" data-doc-section="startup" aria-labelledby="ar-troubleshooting-startup-heading">
+    <h2 id="ar-troubleshooting-startup-heading">التطبيق مش بيبدأ</h2>
+    <div class="docs-prose">
+<p>اتأكد إن <code dir="ltr">node --version</code> بيطلع 24.10 أو أحدث. شغّل <code dir="ltr">npm ci</code> و<code dir="ltr">npm run build</code> من فولدر المشروع قبل تشغيل الإنتاج. كود الخروج <code dir="ltr">127</code> على Linux معناه غالبًا إن خدمة التشغيل مش لاقية أمر. اكتب المسار الكامل لملف Node.js في أمر بداية الخدمة.</p>
+</div>
+  </section>
+  <section id="ar-troubleshooting-database" class="docs-section" data-doc-section="database" aria-labelledby="ar-troubleshooting-database-heading">
+    <h2 id="ar-troubleshooting-database-heading">الداتا بيز مش بتتحفظ</h2>
+    <div class="docs-prose">
+<p>راجع صلاحية الكتابة على <code dir="ltr">.data</code> أو على الفولدر الأب للمسار <code dir="ltr">UNIMATE_DB_PATH</code>. اتأكد إن فيه مساحة كفاية وإن التخزين دائم. لو السجل بيقول إن JSON غير صالح، استرجع نسخة احتياطية سليمة.</p>
+</div>
+  </section>
+  <section id="ar-troubleshooting-uploads-and-voice" class="docs-section" data-doc-section="uploads-and-voice" aria-labelledby="ar-troubleshooting-uploads-and-voice-heading">
+    <h2 id="ar-troubleshooting-uploads-and-voice-heading">مشكلة في الرفع أو الصوت</h2>
+    <div class="docs-prose">
+<p>لو الرفع بيقف، راجع المساحة المتاحة وخلي الوكيل العكسي يسمح بطلبات تكفي أجزاء الرفع اللي حجمها ٤ ميبيبايت. لو قراءة PDF بتاخد وقت طويل، اطلب صفحات أقل. للإملاء الصوتي استخدم HTTPS أو localhost، واسمح بالميكروفون واتأكد إن متصفحك بيدعم الميزة.</p>
+</div>
+  </section>
+  <nav class="docs-pager" aria-label="التنقّل بين الأدلة"><a class="docs-previous" href="#ar-configuration" data-topic-link="configuration"><svg class="icon docs-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-arrow"></use></svg><span><small>السابق</small><strong>الإعدادات</strong></span></a></nav>
+</article>
+    </main>
+    <aside class="docs-contents"><nav aria-label="On this page" data-aria="here"><p><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#glyph-list"></use></svg><span data-ui="here">On this page</span></p><ul id="page-contents"></ul></nav></aside>
+  </div>
+</div>
+<script type="application/json" id="docs-labels">{
+  "en": {
+    "docs": "Docs",
+    "documentation": "UniMate Documentation",
+    "navigation": "Documentation navigation",
+    "here": "On this page",
+    "menu": "Browse documentation",
+    "search": "Search documentation",
+    "searchPlaceholder": "Search topics, commands, or settings…",
+    "searchQuick": "Quick links",
+    "searchResults": "Search results",
+    "searchEmpty": "No matches. Try a section title or a command.",
+    "openChat": "Open UniMate",
+    "close": "Close",
+    "skip": "Skip to content",
+    "copyCode": "Copy",
+    "codeCopied": "Copied",
+    "codeCopySelection": "Code selected. Press Ctrl+C or ⌘C to copy.",
+    "theme": "Theme",
+    "language": "Arabic interface"
+  },
+  "ar": {
+    "docs": "التوثيق",
+    "documentation": "توثيق UniMate",
+    "navigation": "أقسام التوثيق",
+    "here": "في الصفحة دي",
+    "menu": "تصفّح التوثيق",
+    "search": "ابحث في التوثيق",
+    "searchPlaceholder": "ابحث عن موضوع أو أمر أو إعداد…",
+    "searchQuick": "روابط سريعة",
+    "searchResults": "نتائج البحث",
+    "searchEmpty": "مفيش نتائج. جرّب اسم قسم أو أمر.",
+    "openChat": "افتح UniMate",
+    "close": "قفل",
+    "skip": "انتقل للمحتوى",
+    "copyCode": "نسخ",
+    "codeCopied": "اتنسخ",
+    "codeCopySelection": "حددنا النص. اضغط Ctrl+C أو ⌘C عشان تنسخه.",
+    "theme": "المظهر",
+    "language": "واجهة باللغة العربية"
+  }
+}</script>
+</body>
+</html>
