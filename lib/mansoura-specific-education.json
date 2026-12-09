@@ -1,0 +1,258 @@
+{
+  "checkedAt": "2026-12-09",
+  "sources": {
+    "accreditation": {
+      "url": "https://www.mans.edu.eg/mans-news/mansoura-university-accredited-teacher-computer-home-economics",
+      "publishedAt": "2026-10-04"
+    },
+    "conference": {
+      "url": "https://www.mans.edu.eg/mans-news/mansoura-university-faculty-specific-education-future-information-revolution",
+      "publishedAt": "2026-08-20"
+    },
+    "council": {
+      "label": "قائمة مجلس الكلية المرفقة بالمشروع",
+      "type": "provided-council-roster"
+    }
+  },
+  "members": [
+    {
+      "fullName": "محى الدين اسماعيل العلامى",
+      "aliases": ["محيي الدين العلامي", "محي الدين العلامي"],
+      "title": "أستاذ",
+      "position": "عميد كلية التربية النوعية",
+      "councilMembership": "chair",
+      "source": "council",
+      "corroboration": {
+        "source": "accreditation",
+        "publishedName": "محيي الدين العلامي",
+        "position": "عميد كلية التربية النوعية"
+      }
+    },
+    {
+      "fullName": "الهلالى الشربينى الهلالى",
+      "title": "أستاذ",
+      "position": "وزير التربية والتعليم السابق",
+      "positionStatus": "former",
+      "councilMembership": "external",
+      "source": "council"
+    },
+    {
+      "fullName": "أحمد البهى السيد",
+      "title": "أستاذ",
+      "position": "عميد الكلية الأسبق",
+      "positionStatus": "former",
+      "councilMembership": "external",
+      "source": "council"
+    },
+    {
+      "fullName": "عبد الله جاد محمود",
+      "title": "أستاذ",
+      "position": "عميد الكلية السابق",
+      "positionStatus": "former",
+      "councilMembership": "external",
+      "source": "council"
+    },
+    {
+      "fullName": "محمد ابراهيم الشوربجى",
+      "title": "أستاذ",
+      "position": "وكيل الكلية لشئون التعليم والطلاب",
+      "councilMembership": "internal",
+      "source": "council"
+    },
+    {
+      "fullName": "سحر محمد كمال طوبار",
+      "aliases": ["سحر طوبار"],
+      "title": "أستاذ",
+      "position": "وكيل الكلية لشؤون الدراسات العليا والبحوث",
+      "councilMembership": "internal",
+      "source": "council",
+      "corroboration": {
+        "source": "conference",
+        "publishedName": "سحر طوبار",
+        "position": "وكيل الكلية لشؤون الدراسات العليا والبحوث"
+      }
+    },
+    {
+      "fullName": "أحمد عادل عبد الفتاح",
+      "aliases": ["أحمد عبد الفتاح"],
+      "title": "أستاذ",
+      "position": "وكيل الكلية لشؤون خدمة المجتمع وتنمية البيئة",
+      "councilMembership": "internal",
+      "source": "council",
+      "corroboration": {
+        "source": "conference",
+        "publishedName": "أحمد عبد الفتاح",
+        "position": "وكيل الكلية لشؤون خدمة المجتمع وتنمية البيئة"
+      }
+    },
+    {
+      "fullName": "هناء فاروق المهيرى",
+      "aliases": ["هناء المهيري"],
+      "title": "أستاذ",
+      "position": "المشرف على فرع الكلية بميت غمر ومدير وحدة ضمان الجودة",
+      "campus": "Mit Ghamr",
+      "councilMembership": "internal",
+      "source": "council",
+      "corroboration": {
+        "source": "conference",
+        "publishedName": "هناء المهيري",
+        "position": "المشرفة على فرع الكلية بميت غمر"
+      }
+    },
+    {
+      "fullName": "نورا حسن العدوى",
+      "title": "أستاذ",
+      "position": "المشرف على فرع الكلية بمنية النصر",
+      "campus": "Menyet El-Nasr",
+      "councilMembership": "internal",
+      "source": "council"
+    },
+    {
+      "fullName": "أمانى السيد غبور",
+      "title": "أستاذ",
+      "department": "العلوم التربوية والنفسية",
+      "position": "رئيس قسم العلوم التربوية والنفسية",
+      "councilMembership": "internal",
+      "source": "council"
+    },
+    {
+      "fullName": "أحمد حسين محمد حسن",
+      "title": "أستاذ",
+      "department": "الإعلام التربوي",
+      "position": "رئيس قسم الإعلام التربوي",
+      "councilMembership": "internal",
+      "source": "council"
+    },
+    {
+      "fullName": "حنان محمد الشربينى",
+      "title": "أستاذ",
+      "department": "التربية الفنية",
+      "position": "رئيس قسم التربية الفنية",
+      "councilMembership": "internal",
+      "source": "council"
+    },
+    {
+      "fullName": "أمل عبد السميع مأمون",
+      "title": "أستاذ",
+      "department": "الاقتصاد المنزلي",
+      "position": "رئيس قسم الاقتصاد المنزلي",
+      "councilMembership": "internal",
+      "source": "council"
+    },
+    {
+      "fullName": "باسنت فاروق العثملى",
+      "title": "أستاذ",
+      "department": "التربية الموسيقية",
+      "position": "رئيس قسم التربية الموسيقية",
+      "councilMembership": "internal",
+      "source": "council"
+    },
+    {
+      "fullName": "سامى عبد الحميد عيسى",
+      "title": "أستاذ",
+      "department": "تكنولوجيا التعليم",
+      "position": "رئيس قسم تكنولوجيا التعليم",
+      "councilMembership": "internal",
+      "source": "council"
+    },
+    {
+      "fullName": "محمد فوزى العطوى",
+      "title": "أستاذ مساعد",
+      "program": "تكنولوجيا التعليم لذوي الاحتياجات الخاصة",
+      "position": "مدير برنامج تكنولوجيا التعليم لذوي الاحتياجات الخاصة",
+      "councilMembership": "internal",
+      "source": "council"
+    },
+    {
+      "fullName": "حنان الرفاعى عبد القادر",
+      "title": "أستاذ مساعد",
+      "program": "معلم الحاسب الآلي باللغة الإنجليزية",
+      "position": "مدير برنامج معلم الحاسب الآلي باللغة الإنجليزية",
+      "councilMembership": "internal",
+      "source": "council"
+    },
+    {
+      "fullName": "أمانى فوزى الجمل",
+      "title": "أستاذ",
+      "department": "الحاسب الآلي",
+      "position": "ممثل الأساتذة بقسم الحاسب الآلي",
+      "councilMembership": "internal",
+      "source": "council"
+    },
+    {
+      "fullName": "صالح أحمد شاكر",
+      "title": "أستاذ",
+      "department": "تكنولوجيا التعليم",
+      "position": "ممثل الأساتذة بقسم تكنولوجيا التعليم",
+      "councilMembership": "internal",
+      "source": "council"
+    },
+    {
+      "fullName": "سلوى حسن زيد",
+      "title": "أستاذ",
+      "department": "العلوم التربوية والنفسية",
+      "position": "ممثل الأساتذة بقسم العلوم التربوية والنفسية",
+      "councilMembership": "internal",
+      "source": "council"
+    },
+    {
+      "fullName": "بسمة على زلط",
+      "title": "أستاذ",
+      "department": "التربية الفنية",
+      "position": "ممثل الأساتذة بقسم التربية الفنية",
+      "councilMembership": "internal",
+      "source": "council"
+    },
+    {
+      "fullName": "فاطمة محمد الزمزمى",
+      "title": "أستاذ",
+      "department": "الاقتصاد المنزلي",
+      "position": "ممثل الأساتذة بقسم الاقتصاد المنزلي",
+      "councilMembership": "internal",
+      "source": "council"
+    },
+    {
+      "fullName": "انجى حلمى محمود",
+      "title": "أستاذ",
+      "department": "الإعلام التربوي",
+      "position": "ممثل الأساتذة بقسم الإعلام التربوي",
+      "councilMembership": "internal",
+      "source": "council"
+    },
+    {
+      "fullName": "عبير نمر ابراهيم",
+      "title": "أستاذ",
+      "department": "التربية الموسيقية",
+      "position": "ممثل الأساتذة بقسم التربية الموسيقية",
+      "councilMembership": "internal",
+      "source": "council"
+    },
+    {
+      "fullName": "جيهان محمود عبد الحميد",
+      "title": "أستاذ مساعد",
+      "position": "أقدم الأساتذة المساعدين بالكلية",
+      "councilMembership": "internal",
+      "source": "council"
+    },
+    {
+      "fullName": "فاتن احمد المتولى",
+      "title": "مدرس",
+      "position": "أقدم مدرس بالكلية",
+      "councilMembership": "internal",
+      "source": "council"
+    },
+    {
+      "fullName": "محسن الغندور",
+      "position": "وكيل الكلية لشؤون خدمة المجتمع وتنمية البيئة السابق",
+      "positionStatus": "former",
+      "source": "conference"
+    },
+    {
+      "fullName": "هناء المهيري",
+      "position": "المشرفة على فرع الكلية بميت غمر",
+      "positionStatus": "reported",
+      "campus": "Mit Ghamr",
+      "source": "conference"
+    }
+  ]
+}

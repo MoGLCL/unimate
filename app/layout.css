@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+}
+
+html, * {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--accent) 57%, var(--muted)) color-mix(in srgb, var(--surface) 45%, transparent);
+}
+
+.liquid-menu {
+  border: 1px solid var(--glass-line);
+  color: var(--ink);
+  background: var(--surface-raised);
+  box-shadow: var(--glass-highlight), inset 0 -1px 0 color-mix(in srgb, var(--accent) 20%, transparent),
+    0 14px 34px color-mix(in srgb, var(--ink) 17%, transparent);
+}
+
+@supports (backdrop-filter: blur(1px)) {
+  .liquid-menu {
+    background: radial-gradient(ellipse at 0 0, color-mix(in srgb, var(--accent) 24%, transparent), transparent 60%),
+      linear-gradient(145deg, color-mix(in srgb, var(--surface-raised) 87%, transparent),
+      color-mix(in srgb, var(--surface) 76%, transparent));
+    backdrop-filter: blur(24px) saturate(155%);
+  }
+}
+
+.anchored-menu {
+  position: fixed;
+  inset: -1000px auto auto 0;
+  margin: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+.brand-logo {
+  display: block;
+  max-inline-size: 100%;
+  block-size: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 4px rgb(32 53 110 / 30%));
+}
+
+.sr-only {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

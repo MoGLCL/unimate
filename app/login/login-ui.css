@@ -1,0 +1,190 @@
+#login-form > .login-button {
+  margin-block-start: 5px;
+}
+
+.login-button:disabled, .account-switch:disabled {
+  opacity: 0.7;
+  cursor: default;
+}
+
+.account-switch {
+  justify-self: center;
+  padding: 6px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--accent-ink);
+  font-weight: 600;
+}
+
+.account-switch:hover {
+  text-decoration: underline;
+}
+
+.quick-auth {
+  display: grid;
+  justify-items: center;
+  gap: 3px;
+}
+
+.quick-auth ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-block-size: 60px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.quick-auth li {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid var(--glass-line);
+  border-radius: 999px;
+  background: var(--glass-fill);
+  color: var(--ink);
+  box-shadow: var(--glass-highlight), var(--glass-shadow);
+  transition: padding 180ms ease, background 180ms ease;
+}
+
+.quick-auth svg {
+  display: block;
+  flex: none;
+  inline-size: 22px;
+  block-size: 22px;
+}
+
+.quick-auth-label {
+  max-inline-size: 0;
+  overflow: hidden;
+  opacity: 0;
+  white-space: nowrap;
+  font-size: .75rem;
+  font-weight: 650;
+  transition: max-inline-size 180ms ease, margin 180ms ease, opacity 160ms ease;
+}
+
+.quick-auth p {
+  margin: 0;
+  color: var(--muted);
+  font-size: .78rem;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .quick-auth li:hover { padding-inline: 15px; background: var(--glass-hover); }
+  .quick-auth li:hover .quick-auth-label { max-inline-size: 11rem; margin-inline-start: 8px; opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .quick-auth li, .quick-auth-label { transition: none; }
+}
+
+.phone-wrap {
+  padding-inline-start: 12px;
+}
+
+.phone-prefix {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-block-size: 24px;
+  padding-inline-end: 10px;
+  border-inline-end: 1px solid var(--edge);
+  color: var(--muted);
+  font-weight: 650;
+  user-select: none;
+}
+
+.phone-prefix img {
+  display: block;
+  flex: none;
+  border: 1px solid var(--edge);
+  border-radius: 3px;
+}
+
+[dir="rtl"] .login-page .phone-wrap #phone {
+  text-align: left;
+}
+
+[dir="rtl"] .login-page #email {
+  padding-inline: 14px 0;
+}
+
+.password-tools { display: grid; gap: 8px; }
+
+.password-strength {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 4px 8px;
+  color: var(--muted);
+  font-size: .77rem;
+}
+
+.password-strength-value { text-align: end; }
+.password-strength [data-strength="0"], .password-strength [data-strength="1"] { --strength-fill: #e06a6a; }
+.password-strength [data-strength="2"] { --strength-fill: #c08428; }
+.password-strength [data-strength="3"], .password-strength [data-strength="4"] { --strength-fill: var(--accent-ink); }
+
+.password-strength meter {
+  grid-column: 1 / -1;
+  inline-size: 100%;
+  block-size: 6px;
+  overflow: hidden;
+  border: 0;
+  border-radius: 12px;
+  appearance: none;
+  background: var(--edge);
+}
+
+.password-strength meter::-webkit-meter-bar { border: none; background: var(--edge); }
+.password-strength meter::-webkit-meter-optimum-value,
+.password-strength meter::-webkit-meter-suboptimum-value,
+.password-strength meter::-webkit-meter-even-less-good-value { background: var(--strength-fill); }
+.password-strength meter::-moz-meter-bar { background: var(--strength-fill); }
+
+.password-tool-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  justify-self: start;
+  gap: 6px;
+  min-block-size: 32px;
+  padding: 4px 7px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--accent-ink);
+  font-size: .8rem;
+  font-weight: 650;
+}
+
+.password-tool-button:hover:not(:disabled) { border-color: var(--edge); background: var(--glass-hover); }
+.password-tool-button:disabled { opacity: .55; }
+.password-tool-button .icon { inline-size: 15px; block-size: 15px; }
+
+.password-generator {
+  display: grid;
+  gap: 7px;
+  padding: 9px;
+  border-radius: 14px;
+}
+
+.password-generator input {
+  inline-size: 100%;
+  min-inline-size: 0;
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  padding: 6px;
+  background: var(--surface-raised);
+  color: var(--ink);
+  font: .83rem ui-monospace, monospace;
+  text-align: center;
+}
+
+.password-generator-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; }
+.password-generator-actions .use-password { background: var(--glass-hover); }
+.password-generator p { color: var(--muted); font-size: .75rem; }

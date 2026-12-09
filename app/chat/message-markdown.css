@@ -1,0 +1,34 @@
+.bubble-user.formatted-answer > p { white-space: pre-line; }
+.bubble-user.formatted-answer a { color: inherit; text-decoration: underline; text-underline-offset: .15em; }
+
+.formatted-answer .markdown-table {
+  max-inline-size: 100%;
+  overflow: auto;
+  border: 1px solid color-mix(in srgb, currentColor 27%, transparent);
+  border-radius: 9px;
+}
+.markdown-table table { border-collapse: collapse; inline-size: 100%; font-size: .88em; }
+.markdown-table :is(th, td) {
+  min-inline-size: 3.5em;
+  padding: .45em .65em;
+  border-block-end: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+  text-align: start;
+}
+.markdown-table th { background: color-mix(in srgb, currentColor 9%, transparent); }
+.markdown-table tbody tr:last-child td { border-block-end: 0; }
+
+.formatted-answer .contains-task-list { padding-inline-start: 0; }
+.formatted-answer .task-list-item { list-style: none; }
+.formatted-answer .task-list-item + .task-list-item { margin-block-start: .33em; }
+.formatted-answer .task-list-item input[type="checkbox"] {
+  inline-size: 1em;
+  block-size: 1em;
+  margin: 0 .35em 0 0;
+  margin-inline-end: .35em;
+  margin-inline-start: 0;
+  accent-color: var(--accent);
+  vertical-align: -.08em;
+}
+.formatted-answer .task-list-item input:not(:disabled) { cursor: pointer; }
+.formatted-answer .task-list-item:has(> input:checked) { color: var(--muted); }
+.bubble-user.formatted-answer .task-list-item:has(> input:checked) { color: inherit; }
